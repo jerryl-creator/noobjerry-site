@@ -259,14 +259,6 @@ window.GITHUB_DATA = {
       "title": "Add Twitch LIVE badge",
       "sha": "a1e47df",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/a1e47df227c5e128a566ee3dc84650959392372f"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:14:20",
-      "title": "Add Google Search Console verification",
-      "sha": "892aea4",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/892aea4cfde33e4e7f07a09da2d0ef91ea9d883d"
     }
   ]
 };
