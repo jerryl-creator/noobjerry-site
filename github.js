@@ -267,14 +267,6 @@ window.GITHUB_DATA = {
       "title": "Add Google Search Console verification",
       "sha": "892aea4",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/892aea4cfde33e4e7f07a09da2d0ef91ea9d883d"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:11:31",
-      "title": "Feature the newest upload automatically; add sitemap and search-engine profile data",
-      "sha": "169666f",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/169666f3f2e647ae80d4dbcf4f4461867882e8d6"
     }
   ]
 };
