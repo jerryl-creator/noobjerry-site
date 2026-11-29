@@ -48,6 +48,8 @@ window.SITE = {
     handle: "@noob_jerryl",
     url: "https://www.instagram.com/noob_jerryl",
     posts: [
+      { code: "DgRmcbvISr-", type: "post", date: "2026-11-27", image: "images/instagram/DgRmcbvISr-.jpg" },
+      { code: "DgQMI9FPk64", type: "reel", date: "2026-11-27", image: "images/instagram/DgQMI9FPk64.jpg" },
       { code: "DgFa5P_AWCS", type: "reel", date: "2026-11-23", image: "images/instagram/DgFa5P_AWCS.jpg" },
       { code: "Df94_HOGXur", type: "reel", date: "2026-11-20", image: "images/instagram/Df94_HOGXur.jpg" },
       { code: "Df6dC5vGFJY", type: "post", date: "2026-11-18", image: "images/instagram/Df6dC5vGFJY.jpg" },
