@@ -251,14 +251,6 @@ window.GITHUB_DATA = {
       "title": "Show videos 12 at a time with a Load more button",
       "sha": "0046f29",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/0046f29b5ac32fd8bd8e08b81fa4011962786dd8"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:18:51",
-      "title": "Add Twitch LIVE badge",
-      "sha": "a1e47df",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/a1e47df227c5e128a566ee3dc84650959392372f"
     }
   ]
 };
