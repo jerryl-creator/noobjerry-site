@@ -36,6 +36,8 @@ Instagram doesn't let websites read your posts automatically, so this part is by
 2. Save its picture into `images/instagram/` as `CODE.jpg` (portrait 3:4 looks best).
 3. In `content.js` → `instagram.posts`, copy a line to the top and change `code`, `type` (`"post"` or `"reel"`) and `date`.
 
+Keep the grid at 12: when you add a post, delete the oldest line and its picture.
+
 Clicking a tile opens the real post in a popup (reels play there), with a link to Instagram.
 
 ## One-time setup on GitHub (free, about 10 minutes)

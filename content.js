@@ -42,7 +42,7 @@ window.SITE = {
       2. Save its picture into the images/instagram folder, named ABC123.jpg
          (screenshot or "save image"; portrait 3:4 looks best).
       3. Copy a line below, put it at the top, and change code / type / date.
-    The newest 12 look nicest, but you can add as many as you like.
+    Keep it at 12: when you add one, delete the oldest line (and its picture).
   */
   instagram: {
     handle: "@noob_jerryl",
@@ -59,9 +59,7 @@ window.SITE = {
       { code: "Df3aZ0yEkHA", type: "post", date: "2026-11-17", image: "images/instagram/Df3aZ0yEkHA.jpg" },
       { code: "Df1S6mmGNZS", type: "post", date: "2026-11-16", image: "images/instagram/Df1S6mmGNZS.jpg" },
       { code: "Df1NcGimL87", type: "post", date: "2026-11-16", image: "images/instagram/Df1NcGimL87.jpg" },
-      { code: "Df03F4jE9lZ", type: "post", date: "2026-11-16", image: "images/instagram/Df03F4jE9lZ.jpg" },
-      { code: "DfywLYtmBkp", type: "post", date: "2026-11-15", image: "images/instagram/DfywLYtmBkp.jpg" },
-      { code: "Dfys_pSkuK7", type: "post", date: "2026-11-15", image: "images/instagram/Dfys_pSkuK7.jpg" }
+      { code: "Df03F4jE9lZ", type: "post", date: "2026-11-16", image: "images/instagram/Df03F4jE9lZ.jpg" }
     ]
   },
 
