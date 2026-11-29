@@ -341,7 +341,7 @@ h2 { font-family: var(--mono); font-size: 24px; margin: 0; }
 .link-item .arrow { margin-left: auto; color: var(--muted); }
 
 /* footer */
-.footer { text-align: center; padding: 64px 16px 40px; color: var(--text); font-size: 14px; }
+.footer { text-align: center; padding: 56px 16px 72px; color: var(--text); font-size: 14px; }
 .footer p { margin: 4px 0; }
 .muted { color: var(--muted); font-family: var(--mono); font-size: 12px; }
 
@@ -519,6 +519,19 @@ h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow
 .player.ig-mode { width: min(460px, calc(100vw - 32px)); padding-top: 56px; }
 .player.ig-mode .close { top: 10px; }
 .player.ig-mode .player-frame { aspect-ratio: auto; height: min(76vh, 720px); background: #fff; }
+
+/* back to top */
+.to-top {
+  position: fixed; z-index: 9; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  width: 46px; height: 46px; display: grid; place-items: center; cursor: pointer;
+  border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text);
+  box-shadow: 3px 3px 0 var(--ink);
+  opacity: 0; visibility: hidden; transform: translateY(12px);
+  transition: opacity .25s, transform .25s, visibility 0s .25s, border-color .2s;
+}
+.to-top.show { opacity: 1; visibility: visible; transform: none; transition: opacity .25s, transform .25s, border-color .2s; }
+.to-top:hover { border-color: var(--accent); transform: translateY(-3px); }
+.to-top svg { width: 20px; height: 20px; }
 
 /* theme switch animation */
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }

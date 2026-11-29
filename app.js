@@ -48,10 +48,6 @@
   $("social-row").innerHTML = socials.map((s) =>
     `<a class="social-btn" data-platform="${esc(s.platform)}" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}" title="${esc(s.label)}">${icon(s.platform)}</a>`
   ).join("");
-  $("link-list").innerHTML = socials.map((s) =>
-    `<a class="link-item" data-platform="${esc(s.platform)}" href="${esc(s.url)}" target="_blank" rel="noopener">${icon(s.platform)}
-       <div><strong>${esc(s.label)}</strong><span>${esc(s.handle)}</span></div><span class="arrow">↗</span></a>`
-  ).join("");
 
   // ---- videos ----
   // Hand-picked videos (content.js) + automatic uploads (videos.js); hand-picked wins.
@@ -424,6 +420,16 @@
   if (hasIntro) setTimeout(() => root0.classList.remove("intro"), 2600);
   filters.addEventListener("click", () => reveal($("video-grid")));
   // Tiles in a hidden tab can't be seen yet; reveal them when the tab opens.
+
+  // ---- back to top (appears once you've scrolled past the top part) ----
+  const toTop = $("to-top");
+  const paintToTop = () => toTop.classList.toggle("show", window.scrollY > 700);
+  window.addEventListener("scroll", paintToTop, { passive: true });
+  toTop.addEventListener("click", () => {
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+  });
+  paintToTop();
 
   // ---- theme switch (dark monochrome / light) ----
   const root = document.documentElement;

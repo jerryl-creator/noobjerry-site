@@ -105,9 +105,6 @@ def main(site):
     fill('<div class="social-row" id="social-row">', "".join(
         f'<a class="social-btn" data-platform="{esc(s.get("platform"))}" href="{esc(s.get("url"))}" target="_blank" rel="noopener" '
         f'aria-label="{esc(s.get("label"))}" title="{esc(s.get("label"))}">{icon(s.get("platform"))}</a>' for s in socials))
-    fill('<div class="link-list" id="link-list">', "".join(
-        f'<a class="link-item" data-platform="{esc(s.get("platform"))}" href="{esc(s.get("url"))}" target="_blank" rel="noopener">{icon(s.get("platform"))}'
-        f'<div><strong>{esc(s.get("label"))}</strong><span>{esc(s.get("handle"))}</span></div><span class="arrow">↗</span></a>' for s in socials))
 
     # Setup cards
     setup = S.get("setup") or []
@@ -158,7 +155,7 @@ def main(site):
     fill('<span id="footer-name">', esc(name))
 
     page_path.write_text(page, encoding="utf-8")
-    print(f"Pre-rendered: name, bio, {len(socials)} links, {len(setup)} setup cards, {min(12, len(long_videos))} videos"
+    print(f"Pre-rendered: name, bio, {len(socials)} social buttons, {len(setup)} setup cards, {min(12, len(long_videos))} videos"
           + (", featured video" if feat else ""))
 
 
