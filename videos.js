@@ -239,7 +239,7 @@ window.AUTO_VIDEOS = [
       "gaming"
     ],
     "youtubeId": "QhPPXEgkiDM",
-    "description": "Thank you for the tips, Danny! after I watched your shorts #shorts",
+    "description": "",
     "short": true
   },
   {
