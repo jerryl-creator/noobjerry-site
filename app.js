@@ -285,6 +285,11 @@
         </div>
       </article>`).join("");
 
+    // GitHub gives times in UTC; show each date in the visitor's own time zone.
+    const localDate = (d) => {
+      const t = new Date(d + "Z");
+      return isNaN(t) ? esc(d) : t.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
+    };
     const LOG_PAGE = 10;
     const log = GH.changelog || [];
     let logShown = LOG_PAGE;
@@ -293,7 +298,7 @@
       <li class="gh-entry gh-${e.kind}">
         <span class="gh-dot" aria-hidden="true"></span>
         <div class="gh-entry-body">
-          <div class="gh-entry-top">${e.kind === "release" ? `<span class="gh-badge gh-badge-solid">★ ${esc(e.tag)}</span>` : ""}${multiRepo ? `<span class="gh-badge">${esc(e.repo)}</span>` : ""}<time datetime="${esc(e.date)}">${fmtDate(e.date.slice(0, 10))}</time></div>
+          <div class="gh-entry-top">${e.kind === "release" ? `<span class="gh-badge gh-badge-solid">★ ${esc(e.tag)}</span>` : ""}${multiRepo ? `<span class="gh-badge">${esc(e.repo)}</span>` : ""}<time datetime="${esc(e.date)}Z">${localDate(e.date)}</time></div>
           <a href="${esc(e.url)}" target="_blank" rel="noopener" data-gh="${esc(e.repo)}-${e.kind}">${esc(e.title)}</a>
           ${e.kind === "release" && e.text ? `<p>${esc(e.text)}</p>` : ""}
           ${e.kind === "commit" ? `<code>${esc(e.sha)}</code>` : ""}
