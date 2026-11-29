@@ -11,7 +11,7 @@ window.GITHUB_DATA = {
       "language": "JavaScript",
       "stars": 0,
       "topics": [],
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "homepage": "",
       "release": null
     },
@@ -243,14 +243,6 @@ window.GITHUB_DATA = {
       "title": "Update monitors in My Setup",
       "sha": "82935c3",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/82935c3d80d02a944f44f036f830ea5ca129932d"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:23:42",
-      "title": "Show videos 12 at a time with a Load more button",
-      "sha": "0046f29",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/0046f29b5ac32fd8bd8e08b81fa4011962786dd8"
     }
   ]
 };
