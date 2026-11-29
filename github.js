@@ -5,6 +5,17 @@ window.GITHUB_DATA = {
   "url": "https://github.com/jerryl-creator",
   "projects": [
     {
+      "name": "noobjerry-site",
+      "url": "https://github.com/jerryl-creator/noobjerry-site",
+      "description": "NoobJerry - videos and links",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated": "2026-11-29",
+      "homepage": "",
+      "release": null
+    },
+    {
       "name": "nyanspect",
       "url": "https://github.com/jerryl-creator/nyanspect",
       "description": "Anime-styled hardware tester for keyboards (full layout + numpad), dead pixels and speakers. Rust + egui, Windows & Linux.",
@@ -23,20 +34,17 @@ window.GITHUB_DATA = {
         "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2",
         "date": "2026-11-28"
       }
-    },
-    {
-      "name": "noobjerry-site",
-      "url": "https://github.com/jerryl-creator/noobjerry-site",
-      "description": "NoobJerry - videos and links",
-      "language": "JavaScript",
-      "stars": 0,
-      "topics": [],
-      "updated": "2026-11-28",
-      "homepage": "",
-      "release": null
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-29T05:11:27",
+      "title": "Stop the auto-updater committing every run and shrinking the changelog",
+      "sha": "e29ca40",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/e29ca408bbdf79ba6c759d8ed7d085d27fc1c21e"
+    },
     {
       "kind": "commit",
       "repo": "noobjerry-site",
@@ -315,14 +323,6 @@ window.GITHUB_DATA = {
       "title": "Version file links on each publish so phones get updates right away",
       "sha": "42b1dc2",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/42b1dc2fea4df07deaa6ace5f98b11d211733bcd"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T09:39:20",
-      "title": "Stop the page scrolling sideways on phones",
-      "sha": "9ed3f2d",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/9ed3f2d75d572a0c966c3fbd41ca0b3e05295beb"
     }
   ]
 };
