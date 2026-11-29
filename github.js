@@ -40,6 +40,14 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "noobjerry-site",
+      "date": "2026-11-29T05:24:08",
+      "title": "Add two new Instagram posts (Nov 27)",
+      "sha": "9f8052c",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/9f8052cf2ffb22a085c5622120aa1a8293f4ec11"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
       "date": "2026-11-29T05:11:27",
       "title": "Stop the auto-updater committing every run and shrinking the changelog",
       "sha": "e29ca40",
@@ -315,14 +323,6 @@ window.GITHUB_DATA = {
       "title": "Add link preview card, site icon and My Setup section",
       "sha": "e7e1214",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/e7e1214281ce0d7db763444e89a8e43d17d03ab5"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T09:40:15",
-      "title": "Version file links on each publish so phones get updates right away",
-      "sha": "42b1dc2",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/42b1dc2fea4df07deaa6ace5f98b11d211733bcd"
     }
   ]
 };
