@@ -40,6 +40,14 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "noobjerry-site",
+      "date": "2026-11-29T05:27:06",
+      "title": "Keep the Instagram grid at the latest 12 posts",
+      "sha": "01c8a7e",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/01c8a7e59575ebe0b270a380b6579d1e5e5969fe"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
       "date": "2026-11-29T05:24:08",
       "title": "Add two new Instagram posts (Nov 27)",
       "sha": "9f8052c",
@@ -315,14 +323,6 @@ window.GITHUB_DATA = {
       "title": "Add Twitch link",
       "sha": "bea6fd2",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/bea6fd297e41e8bd3cd7347e630c667292b91083"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T09:51:25",
-      "title": "Add link preview card, site icon and My Setup section",
-      "sha": "e7e1214",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/e7e1214281ce0d7db763444e89a8e43d17d03ab5"
     }
   ]
 };
