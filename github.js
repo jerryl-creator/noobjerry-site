@@ -40,6 +40,14 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "noobjerry-site",
+      "date": "2026-11-29T05:44:47",
+      "title": "Show changelog dates in the visitor's time zone",
+      "sha": "17c2566",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/17c25662004000ebee533e182e9519656981d1d9"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
       "date": "2026-11-29T05:29:26",
       "title": "Add back-to-top button; remove the duplicate links section",
       "sha": "34c1ff6",
@@ -315,14 +323,6 @@ window.GITHUB_DATA = {
       "title": "Turn on GoatCounter visitor stats",
       "sha": "ac73d40",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/ac73d405a55f66ba5e2a5a7e6a48749a753336e0"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T09:58:21",
-      "title": "Add video search, Shorts filter and optional GoatCounter stats",
-      "sha": "0bae60f",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/0bae60f1c5f6a538d34426fa4ad44ae5a0ab9961"
     }
   ]
 };
