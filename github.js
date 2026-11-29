@@ -5,17 +5,6 @@ window.GITHUB_DATA = {
   "url": "https://github.com/jerryl-creator",
   "projects": [
     {
-      "name": "noobjerry-site",
-      "url": "https://github.com/jerryl-creator/noobjerry-site",
-      "description": "NoobJerry - videos and links",
-      "language": "JavaScript",
-      "stars": 0,
-      "topics": [],
-      "updated": "2026-11-29",
-      "homepage": "",
-      "release": null
-    },
-    {
       "name": "nyanspect",
       "url": "https://github.com/jerryl-creator/nyanspect",
       "description": "Anime-styled hardware tester for keyboards (full layout + numpad), dead pixels and speakers. Rust + egui, Windows & Linux.",
@@ -34,6 +23,17 @@ window.GITHUB_DATA = {
         "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2",
         "date": "2026-11-28"
       }
+    },
+    {
+      "name": "noobjerry-site",
+      "url": "https://github.com/jerryl-creator/noobjerry-site",
+      "description": "NoobJerry - videos and links",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated": "2026-11-28",
+      "homepage": "",
+      "release": null
     }
   ],
   "changelog": [
@@ -243,6 +243,86 @@ window.GITHUB_DATA = {
       "title": "Update monitors in My Setup",
       "sha": "82935c3",
       "url": "https://github.com/jerryl-creator/noobjerry-site/commit/82935c3d80d02a944f44f036f830ea5ca129932d"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T10:23:42",
+      "title": "Show videos 12 at a time with a Load more button",
+      "sha": "0046f29",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/0046f29b5ac32fd8bd8e08b81fa4011962786dd8"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T10:18:51",
+      "title": "Add Twitch LIVE badge",
+      "sha": "a1e47df",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/a1e47df227c5e128a566ee3dc84650959392372f"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T10:14:20",
+      "title": "Add Google Search Console verification",
+      "sha": "892aea4",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/892aea4cfde33e4e7f07a09da2d0ef91ea9d883d"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T10:11:31",
+      "title": "Feature the newest upload automatically; add sitemap and search-engine profile data",
+      "sha": "169666f",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/169666f3f2e647ae80d4dbcf4f4461867882e8d6"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T10:05:35",
+      "title": "Turn on GoatCounter visitor stats",
+      "sha": "ac73d40",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/ac73d405a55f66ba5e2a5a7e6a48749a753336e0"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T09:58:21",
+      "title": "Add video search, Shorts filter and optional GoatCounter stats",
+      "sha": "0bae60f",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/0bae60f1c5f6a538d34426fa4ad44ae5a0ab9961"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T09:52:43",
+      "title": "Add Twitch link",
+      "sha": "bea6fd2",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/bea6fd297e41e8bd3cd7347e630c667292b91083"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T09:51:25",
+      "title": "Add link preview card, site icon and My Setup section",
+      "sha": "e7e1214",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/e7e1214281ce0d7db763444e89a8e43d17d03ab5"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T09:40:15",
+      "title": "Version file links on each publish so phones get updates right away",
+      "sha": "42b1dc2",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/42b1dc2fea4df07deaa6ace5f98b11d211733bcd"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-11-24T09:39:20",
+      "title": "Stop the page scrolling sideways on phones",
+      "sha": "9ed3f2d",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/9ed3f2d75d572a0c966c3fbd41ca0b3e05295beb"
     }
   ]
 };

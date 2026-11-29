@@ -66,7 +66,7 @@ def main():
                 "language": r["language"] or "",
                 "stars": r["stargazers_count"],
                 "topics": r.get("topics", [])[:4],
-                "updated": r["pushed_at"][:10],
+                "updated": "",  # filled in below from your own commits
                 "homepage": r["homepage"] or "",
                 "release": {"tag": latest["tag_name"], "url": latest["html_url"], "date": latest["published_at"][:10]} if latest else None,
             })
@@ -79,10 +79,16 @@ def main():
             # "Nyanspect 2.0.2"-style version-bump commits just repeat their release.
             norm = lambda t: re.sub(r"\bv(?=\d)", "", t.lower()).strip()
             release_titles = {norm(x["name"] or x["tag_name"]) for x in releases}
-            for c in api(f"repos/{USER}/{name}/commits?per_page={MAX_COMMITS_PER_REPO}"):
-                who = (c.get("author") or {}).get("login") or c["commit"]["author"]["name"]
+            # Ignore the robot's own commits entirely: read plenty, keep your newest ones.
+            # (Counting them would change github.js on every run and make the robot commit forever.)
+            human = [c for c in api(f"repos/{USER}/{name}/commits?per_page=100")
+                     if ((c.get("author") or {}).get("login") or c["commit"]["author"]["name"]) not in BOTS]
+            # "Updated" = your latest real work (a commit or a release), not the robot's.
+            dates = [c["commit"]["author"]["date"][:10] for c in human[:1]] + [x["published_at"][:10] for x in releases[:1]]
+            projects[-1]["updated"] = max(dates) if dates else r["created_at"][:10]
+            for c in human[:MAX_COMMITS_PER_REPO]:
                 first_line = c["commit"]["message"].splitlines()[0]
-                if who in BOTS or norm(first_line) in release_titles:
+                if norm(first_line) in release_titles:
                     continue
                 log.append({
                     "kind": "commit", "repo": name, "date": c["commit"]["author"]["date"][:19],
@@ -94,6 +100,7 @@ def main():
         return
 
     log.sort(key=lambda e: e["date"], reverse=True)
+    projects.sort(key=lambda p: (p["updated"], p["name"]), reverse=True)
     data = {"user": USER, "url": f"https://github.com/{USER}", "projects": projects, "changelog": log[:MAX_CHANGELOG]}
     OUT.write_text(HEADER + "window.GITHUB_DATA = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n",
                    encoding="utf-8")
