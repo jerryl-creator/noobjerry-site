@@ -5,6 +5,26 @@ window.GITHUB_DATA = {
   "url": "https://github.com/jerryl-creator",
   "projects": [
     {
+      "name": "diskscope",
+      "url": "https://github.com/jerryl-creator/diskscope",
+      "description": "Disk usage, SMART health, speed tests, partition editing and data recovery for Linux and Windows. GUI + TUI, in Rust.",
+      "language": "Rust",
+      "stars": 0,
+      "topics": [
+        "data-recovery",
+        "disk-usage",
+        "egui",
+        "linux"
+      ],
+      "updated": "2026-12-03",
+      "homepage": "",
+      "release": {
+        "tag": "v0.1.1",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.1.1",
+        "date": "2026-12-03"
+      }
+    },
+    {
       "name": "noobjerry-site",
       "url": "https://github.com/jerryl-creator/noobjerry-site",
       "description": "NoobJerry - videos and links",
@@ -37,6 +57,135 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T08:46:17",
+      "title": "History: no duplicate Temperature column in Latest readings",
+      "sha": "ff12cf5",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/ff12cf59ce220f888099e8f21397cb11202a4c55"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T08:40:17",
+      "title": "Health history with trend alerts; restart as administrator",
+      "sha": "1256fbd",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/1256fbdbddfd73561ae347415b0847e1f8b0d7df"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T07:30:51",
+      "title": "Repo hygiene: issue templates, Dependabot, cargo audit, changelog, security policy",
+      "sha": "699ce0a",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/699ce0a9d6975862e0f3350535108040fac9c1f3"
+    },
+    {
+      "kind": "release",
+      "repo": "diskscope",
+      "date": "2026-12-03T07:05:32",
+      "title": "v0.1.1",
+      "tag": "v0.1.1",
+      "text": "",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.1.1"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T06:51:37",
+      "title": "release: build Linux binaries on Ubuntu 22.04 so they run on older distros",
+      "sha": "611de2c",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/611de2cfff56738be294b7861b8a8d1c5e1d3906"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T05:57:35",
+      "title": "docs: README screenshots, TUI animation, theme bands, social preview",
+      "sha": "38fed0a",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/38fed0ad9a8f485156b76dd4904a09c6479c1ab2"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T05:43:31",
+      "title": "Interface styles: follow system theme, accent colour, text size, TUI themes",
+      "sha": "1420c55",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/1420c55c4bca14eacc47d8ec19203a595a3e0a36"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T05:27:48",
+      "title": "Prepare for GitHub: licenses, CI, releases, README",
+      "sha": "5f9c81e",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/5f9c81e3652e13ae8c981472c5375e7d56731c45"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T05:27:48",
+      "title": "core: fuzz every disk parser and fix the overflows it found",
+      "sha": "0efc5c0",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/0efc5c00e848bc7937b69aaab6356ed67e4808f9"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T04:20:06",
+      "title": "selftest: save the report in the sudo user's Documents, owned by them",
+      "sha": "7931731",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/793173188631803904f9b4dd3016ef19b4015c1d"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T04:18:16",
+      "title": "Fix false lost-partition finds inside healthy partitions; bench order",
+      "sha": "fa32649",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/fa326491f155098f21212628d2753a274fd15f73"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T03:52:51",
+      "title": "Self-test: diskscope --selftest checks every feature on the real machine",
+      "sha": "353c2c5",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/353c2c5791c51d0860d6f6f9cbaf43bba599491c"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-02T09:29:09",
+      "title": "Tests tab: speed test and free-space fill & verify",
+      "sha": "9791308",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/979130817ba770dbc20111ee5ee006f215c1115f"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-02T08:33:05",
+      "title": "Recovery tab (GUI + TUI), drive info and storage map pages",
+      "sha": "7c6d9ec",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/7c6d9ecb007babf61b50e2566782f406639a0f8b"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-02T07:35:35",
+      "title": "core: drive identity, storage map, imaging, lost partitions, NTFS recovery, report, assistant",
+      "sha": "060bfb5",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/060bfb52da0d0a637551eab71afb12f98e4bdd02"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-02T07:07:08",
+      "title": "GUI: icon rail slides open on hover",
+      "sha": "c26e1ec",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/c26e1ec6b30bde7e75ebbbf1a98b598ea9981285"
+    },
     {
       "kind": "commit",
       "repo": "noobjerry-site",
@@ -231,98 +380,6 @@ window.GITHUB_DATA = {
       "title": "Gamepad: stick drift test and per-motor vibration test",
       "sha": "cb57ac3",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/cb57ac3910928d7f25fb65a7415552c1eb6009a0"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-26T06:29:01",
-      "title": "Add GitHub link",
-      "sha": "e5277d9",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/e5277d9dfc33cc9ba7d8baf218f46fd3b4139a11"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-26T05:53:37",
-      "title": "Nyanspect v1.3.0",
-      "tag": "v1.3.0",
-      "text": "Not sure which? Open Settings → System → About and check System type. Each download is a single file with no installer. Windows may show a SmartScreen warning because the files aren't code-signed:…",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v1.3.0"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-26T05:35:39",
-      "title": "HW Test v1.2.0",
-      "tag": "v1.2.0",
-      "text": "Not sure? Open Settings → System → About and check System type. Each download is a single file with no installer. Windows may show a SmartScreen warning because the files aren't code-signed: choose…",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v1.2.0"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-26T05:12:11",
-      "title": "HW Test v1.1.0",
-      "tag": "v1.1.0",
-      "text": "The app itself is the same as v1.0.0. This release is about the project around it:",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v1.1.0"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-26T04:06:43",
-      "title": "HW Test v1.0.0",
-      "tag": "v1.0.0",
-      "text": "Windows may show a SmartScreen warning because the file isn't code-signed: choose More info → Run anyway.",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v1.0.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:28:22",
-      "title": "Update monitors in My Setup",
-      "sha": "82935c3",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/82935c3d80d02a944f44f036f830ea5ca129932d"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:23:42",
-      "title": "Show videos 12 at a time with a Load more button",
-      "sha": "0046f29",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/0046f29b5ac32fd8bd8e08b81fa4011962786dd8"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:18:51",
-      "title": "Add Twitch LIVE badge",
-      "sha": "a1e47df",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/a1e47df227c5e128a566ee3dc84650959392372f"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:14:20",
-      "title": "Add Google Search Console verification",
-      "sha": "892aea4",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/892aea4cfde33e4e7f07a09da2d0ef91ea9d883d"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:11:31",
-      "title": "Feature the newest upload automatically; add sitemap and search-engine profile data",
-      "sha": "169666f",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/169666f3f2e647ae80d4dbcf4f4461867882e8d6"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-24T10:05:35",
-      "title": "Turn on GoatCounter visitor stats",
-      "sha": "ac73d40",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/ac73d405a55f66ba5e2a5a7e6a48749a753336e0"
     }
   ]
 };
