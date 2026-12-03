@@ -19,8 +19,8 @@ window.GITHUB_DATA = {
       "updated": "2026-12-03",
       "homepage": "",
       "release": {
-        "tag": "v0.1.1",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.1.1",
+        "tag": "v0.2.0",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.2.0",
         "date": "2026-12-03"
       }
     },
@@ -57,6 +57,23 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "release",
+      "repo": "diskscope",
+      "date": "2026-12-03T09:26:35",
+      "title": "v0.2.0",
+      "tag": "v0.2.0",
+      "text": "",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.2.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-03T09:16:54",
+      "title": "Release 0.2.0: health history, restart as administrator",
+      "sha": "a39eaab",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/a39eaab62b391664264c6affef58766adc7efeb8"
+    },
     {
       "kind": "commit",
       "repo": "diskscope",
@@ -177,14 +194,6 @@ window.GITHUB_DATA = {
       "title": "core: drive identity, storage map, imaging, lost partitions, NTFS recovery, report, assistant",
       "sha": "060bfb5",
       "url": "https://github.com/jerryl-creator/diskscope/commit/060bfb52da0d0a637551eab71afb12f98e4bdd02"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-02T07:07:08",
-      "title": "GUI: icon rail slides open on hover",
-      "sha": "c26e1ec",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/c26e1ec6b30bde7e75ebbbf1a98b598ea9981285"
     },
     {
       "kind": "commit",
@@ -372,14 +381,6 @@ window.GITHUB_DATA = {
       "title": "System page: more battery details",
       "sha": "af0f9c3",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/af0f9c3aed44fbb5ad46e0da2c7069c5228fc3a8"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-27T10:43:57",
-      "title": "Gamepad: stick drift test and per-motor vibration test",
-      "sha": "cb57ac3",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/cb57ac3910928d7f25fb65a7415552c1eb6009a0"
     }
   ]
 };
