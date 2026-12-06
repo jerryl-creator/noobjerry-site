@@ -9,7 +9,7 @@ window.AUTO_VIDEOS = [
       "gaming"
     ],
     "youtubeId": "WYP_66MIwSg",
-    "description": "This is smooth even on the browser running.",
+    "description": "*UPDATE*",
     "short": false
   },
   {
