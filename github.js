@@ -19,8 +19,8 @@ window.GITHUB_DATA = {
       "updated": "2026-12-08",
       "homepage": "",
       "release": {
-        "tag": "v0.4.0",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.0",
+        "tag": "v0.4.1",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.1",
         "date": "2026-12-08"
       }
     },
@@ -60,10 +60,43 @@ window.GITHUB_DATA = {
     {
       "kind": "release",
       "repo": "diskscope",
+      "date": "2026-12-08T11:04:15",
+      "title": "v0.4.1",
+      "tag": "v0.4.1",
+      "text": "its end overwritten, a RIFF or BMP header with a wrong size) no longer",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.1"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T10:54:29",
+      "title": "Release 0.4.1",
+      "sha": "7740072",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/774007280cc8906aed3d1a6bb0e5a90a40414fff"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T10:47:52",
+      "title": "Search by content and Recover files: fixes from a review",
+      "sha": "97dca0f",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/97dca0fc118f6028a72c8a40c165f2809691cffd"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T10:36:12",
+      "title": "Release: description from the CHANGELOG.md section",
+      "sha": "75fb795",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/75fb795689f8a94ae0c6908c90ec2b42ff1aee81"
+    },
+    {
+      "kind": "release",
+      "repo": "diskscope",
       "date": "2026-12-08T09:06:54",
       "title": "v0.4.0",
       "tag": "v0.4.0",
-      "text": "",
+      "text": "otherwise, and a verdict on whether the content still matches the name",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.0"
     },
     {
@@ -136,7 +169,7 @@ window.GITHUB_DATA = {
       "date": "2026-12-08T05:17:43",
       "title": "v0.3.0",
       "tag": "v0.3.0",
-      "text": "",
+      "text": "cards), next to NTFS: deleted files are found with their long names and",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.3.0"
     },
     {
@@ -172,36 +205,12 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/diskscope/commit/b86aebd945984c1cf2719d619dee96f5bf6d5c7b"
     },
     {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T04:31:42",
-      "title": "Self-test round trip tells TRIM from a reading bug; BitLocker TRIM note",
-      "sha": "334b1b5",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/334b1b5cee02cfdca57ad103506afb7f676ed73a"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T04:01:32",
-      "title": "FAT12/16/32 and exFAT file recovery",
-      "sha": "225e7d2",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/225e7d2f24948267425cf8e68250b8a3c21c2dd9"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T03:55:24",
-      "title": "Background health checks with notifications",
-      "sha": "3a2573b",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/3a2573b224b717847a779685c8e67dfbc56d54d7"
-    },
-    {
       "kind": "release",
       "repo": "diskscope",
       "date": "2026-12-03T09:26:35",
       "title": "v0.2.0",
       "tag": "v0.2.0",
-      "text": "",
+      "text": "new History page charts temperature, wear, spare and error counters, and",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.2.0"
     },
     {
@@ -210,7 +219,7 @@ window.GITHUB_DATA = {
       "date": "2026-12-03T07:05:32",
       "title": "v0.1.1",
       "tag": "v0.1.1",
-      "text": "",
+      "text": "or newer, so they run on Ubuntu 22.04+, Debian 12+ and Fedora 36+.",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.1.1"
     },
     {
@@ -375,14 +384,6 @@ window.GITHUB_DATA = {
       "title": "Top bar: sun / moon button to switch between dark and light",
       "sha": "8421a15",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/8421a154908a44e594e36e0c8eb18fb41072c4e8"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T02:56:34",
-      "title": "Light (paper) theme, and a fix for the report's empty System section",
-      "sha": "f0d0ef5",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/f0d0ef5ed31de07a681678d65a5912c4277c894e"
     }
   ]
 };
