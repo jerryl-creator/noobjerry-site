@@ -19,8 +19,8 @@ window.GITHUB_DATA = {
       "updated": "2026-12-08",
       "homepage": "",
       "release": {
-        "tag": "v0.3.0",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.3.0",
+        "tag": "v0.4.0",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.0",
         "date": "2026-12-08"
       }
     },
@@ -57,6 +57,23 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "release",
+      "repo": "diskscope",
+      "date": "2026-12-08T09:06:54",
+      "title": "v0.4.0",
+      "tag": "v0.4.0",
+      "text": "",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T08:57:43",
+      "title": "Release 0.4.0",
+      "sha": "e5d3e40",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/e5d3e4090aac8185d2aeac30f472299cc43be642"
+    },
     {
       "kind": "commit",
       "repo": "diskscope",
@@ -177,14 +194,6 @@ window.GITHUB_DATA = {
       "title": "Background health checks with notifications",
       "sha": "3a2573b",
       "url": "https://github.com/jerryl-creator/diskscope/commit/3a2573b224b717847a779685c8e67dfbc56d54d7"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T03:51:41",
-      "title": "Windows fixes from the first Windows self-test",
-      "sha": "3513dc5",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/3513dc582f37e7801f526ec0e422f4164b13f4ce"
     },
     {
       "kind": "release",
@@ -374,14 +383,6 @@ window.GITHUB_DATA = {
       "title": "Light (paper) theme, and a fix for the report's empty System section",
       "sha": "f0d0ef5",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/f0d0ef5ed31de07a681678d65a5912c4277c894e"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T02:41:03",
-      "title": "System page: list integrated and discrete GPUs",
-      "sha": "f6add1d",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/f6add1d0702bae868ae029eca9390c173b4e314d"
     }
   ]
 };
