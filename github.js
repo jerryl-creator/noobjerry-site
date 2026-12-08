@@ -19,9 +19,9 @@ window.GITHUB_DATA = {
       "updated": "2026-12-08",
       "homepage": "",
       "release": {
-        "tag": "v0.2.0",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.2.0",
-        "date": "2026-12-03"
+        "tag": "v0.3.0",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.3.0",
+        "date": "2026-12-08"
       }
     },
     {
@@ -60,6 +60,111 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "diskscope",
+      "date": "2026-12-08T07:29:29",
+      "title": "Recover files: content check marks, type chips, pinned action bar",
+      "sha": "4757622",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/475762272f75241cf0e4d7073455ec17d09b41f1"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T06:29:43",
+      "title": "GUI: Recovery pages and Health history scroll",
+      "sha": "43a5b9d",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/43a5b9de06cfe68d3252ed1d79bd4ff744e34192"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T06:10:40",
+      "title": "Carving: name photos by capture date, search free space only; provenance",
+      "sha": "473a207",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/473a20750d337d021fc2814d480b15515b659e9e"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T05:48:24",
+      "title": "README and changelog: previews, content search, new screenshots",
+      "sha": "91963da",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/91963da4d2c89873a08c6c0f84a18163a8d52778"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T05:48:06",
+      "title": "README screenshots: Recover files with a preview, Health history",
+      "sha": "3c30045",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/3c3004537fffb954a150aafdc944cca0559f7682"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T05:40:00",
+      "title": "File carving: Search by content in Recover files",
+      "sha": "a80e60e",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/a80e60e190f23f06c679b95d1c5a0fc928d07345"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T05:33:07",
+      "title": "Previews in Recover files; SmartScreen note",
+      "sha": "26f7248",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/26f7248a8ff241d4b55cedd6264cb5c2c7868bcb"
+    },
+    {
+      "kind": "release",
+      "repo": "diskscope",
+      "date": "2026-12-08T05:17:43",
+      "title": "v0.3.0",
+      "tag": "v0.3.0",
+      "text": "",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.3.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T05:09:01",
+      "title": "Release 0.3.0: FAT/exFAT recovery, background health checks, BitLocker, Windows fixes",
+      "sha": "b0944d7",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/b0944d730127c75ef2a3b9bb4f4a7cef717bc3d0"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T05:06:57",
+      "title": "NVMe: reject invalid Identify Controller data (TRIM shown as \"No\")",
+      "sha": "cfb1dec",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/cfb1dec7f03507227c6d6092a66d6124e723182b"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T04:55:04",
+      "title": "Self-test: read only the test files' MFT records (record reuse race)",
+      "sha": "6efd205",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/6efd205dfb1658981f92d145a3f25c66b0c66793"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T04:44:42",
+      "title": "Self-test round trip: find test files by tagged names, retry the listing",
+      "sha": "b86aebd",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/b86aebd945984c1cf2719d619dee96f5bf6d5c7b"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T04:31:42",
+      "title": "Self-test round trip tells TRIM from a reading bug; BitLocker TRIM note",
+      "sha": "334b1b5",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/334b1b5cee02cfdca57ad103506afb7f676ed73a"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
       "date": "2026-12-08T04:01:32",
       "title": "FAT12/16/32 and exFAT file recovery",
       "sha": "225e7d2",
@@ -91,38 +196,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.2.0"
     },
     {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T09:16:54",
-      "title": "Release 0.2.0: health history, restart as administrator",
-      "sha": "a39eaab",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/a39eaab62b391664264c6affef58766adc7efeb8"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T08:46:17",
-      "title": "History: no duplicate Temperature column in Latest readings",
-      "sha": "ff12cf5",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/ff12cf59ce220f888099e8f21397cb11202a4c55"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T08:40:17",
-      "title": "Health history with trend alerts; restart as administrator",
-      "sha": "1256fbd",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/1256fbdbddfd73561ae347415b0847e1f8b0d7df"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T07:30:51",
-      "title": "Repo hygiene: issue templates, Dependabot, cargo audit, changelog, security policy",
-      "sha": "699ce0a",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/699ce0a9d6975862e0f3350535108040fac9c1f3"
-    },
-    {
       "kind": "release",
       "repo": "diskscope",
       "date": "2026-12-03T07:05:32",
@@ -130,70 +203,6 @@ window.GITHUB_DATA = {
       "tag": "v0.1.1",
       "text": "",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.1.1"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T06:51:37",
-      "title": "release: build Linux binaries on Ubuntu 22.04 so they run on older distros",
-      "sha": "611de2c",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/611de2cfff56738be294b7861b8a8d1c5e1d3906"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T05:57:35",
-      "title": "docs: README screenshots, TUI animation, theme bands, social preview",
-      "sha": "38fed0a",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/38fed0ad9a8f485156b76dd4904a09c6479c1ab2"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T05:43:31",
-      "title": "Interface styles: follow system theme, accent colour, text size, TUI themes",
-      "sha": "1420c55",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/1420c55c4bca14eacc47d8ec19203a595a3e0a36"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T05:27:48",
-      "title": "Prepare for GitHub: licenses, CI, releases, README",
-      "sha": "5f9c81e",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/5f9c81e3652e13ae8c981472c5375e7d56731c45"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T05:27:48",
-      "title": "core: fuzz every disk parser and fix the overflows it found",
-      "sha": "0efc5c0",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/0efc5c00e848bc7937b69aaab6356ed67e4808f9"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T04:20:06",
-      "title": "selftest: save the report in the sudo user's Documents, owned by them",
-      "sha": "7931731",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/793173188631803904f9b4dd3016ef19b4015c1d"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T04:18:16",
-      "title": "Fix false lost-partition finds inside healthy partitions; bench order",
-      "sha": "fa32649",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/fa326491f155098f21212628d2753a274fd15f73"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-03T03:52:51",
-      "title": "Self-test: diskscope --selftest checks every feature on the real machine",
-      "sha": "353c2c5",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/353c2c5791c51d0860d6f6f9cbaf43bba599491c"
     },
     {
       "kind": "commit",
@@ -373,14 +382,6 @@ window.GITHUB_DATA = {
       "title": "System page: list integrated and discrete GPUs",
       "sha": "f6add1d",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/f6add1d0702bae868ae029eca9390c173b4e314d"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T02:33:31",
-      "title": "System page: more battery details",
-      "sha": "af0f9c3",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/af0f9c3aed44fbb5ad46e0da2c7069c5228fc3a8"
     }
   ]
 };
