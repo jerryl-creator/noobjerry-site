@@ -16,7 +16,7 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-03",
+      "updated": "2026-12-08",
       "homepage": "",
       "release": {
         "tag": "v0.2.0",
@@ -57,6 +57,30 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T04:01:32",
+      "title": "FAT12/16/32 and exFAT file recovery",
+      "sha": "225e7d2",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/225e7d2f24948267425cf8e68250b8a3c21c2dd9"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T03:55:24",
+      "title": "Background health checks with notifications",
+      "sha": "3a2573b",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/3a2573b224b717847a779685c8e67dfbc56d54d7"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-08T03:51:41",
+      "title": "Windows fixes from the first Windows self-test",
+      "sha": "3513dc5",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/3513dc582f37e7801f526ec0e422f4164b13f4ce"
+    },
     {
       "kind": "release",
       "repo": "diskscope",
@@ -170,30 +194,6 @@ window.GITHUB_DATA = {
       "title": "Self-test: diskscope --selftest checks every feature on the real machine",
       "sha": "353c2c5",
       "url": "https://github.com/jerryl-creator/diskscope/commit/353c2c5791c51d0860d6f6f9cbaf43bba599491c"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-02T09:29:09",
-      "title": "Tests tab: speed test and free-space fill & verify",
-      "sha": "9791308",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/979130817ba770dbc20111ee5ee006f215c1115f"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-02T08:33:05",
-      "title": "Recovery tab (GUI + TUI), drive info and storage map pages",
-      "sha": "7c6d9ec",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/7c6d9ecb007babf61b50e2566782f406639a0f8b"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-02T07:35:35",
-      "title": "core: drive identity, storage map, imaging, lost partitions, NTFS recovery, report, assistant",
-      "sha": "060bfb5",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/060bfb52da0d0a637551eab71afb12f98e4bdd02"
     },
     {
       "kind": "commit",
