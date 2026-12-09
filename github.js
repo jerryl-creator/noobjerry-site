@@ -16,7 +16,7 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "homepage": "",
       "release": {
         "tag": "v0.4.1",
@@ -57,6 +57,14 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-09T03:16:15",
+      "title": "Recover files: photo grid, sortable columns, recover from the preview",
+      "sha": "3626140",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/3626140e472db9e1cb880ea58f59c80e6b30db29"
+    },
     {
       "kind": "release",
       "repo": "diskscope",
@@ -195,14 +203,6 @@ window.GITHUB_DATA = {
       "title": "Self-test: read only the test files' MFT records (record reuse race)",
       "sha": "6efd205",
       "url": "https://github.com/jerryl-creator/diskscope/commit/6efd205dfb1658981f92d145a3f25c66b0c66793"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T04:44:42",
-      "title": "Self-test round trip: find test files by tagged names, retry the listing",
-      "sha": "b86aebd",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/b86aebd945984c1cf2719d619dee96f5bf6d5c7b"
     },
     {
       "kind": "release",
