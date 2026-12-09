@@ -60,6 +60,22 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "diskscope",
+      "date": "2026-12-09T05:18:08",
+      "title": "Self-test: timing breakdown of the NTFS file list",
+      "sha": "35e4858",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/35e48588ad484593d8183388b21db2b8b0dd9f1b"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-09T04:30:29",
+      "title": "Faster search by content and Recover files list",
+      "sha": "8c9383d",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/8c9383dc110e28c498ef7f25f9a9503e761a14ef"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
       "date": "2026-12-09T03:16:15",
       "title": "Recover files: photo grid, sortable columns, recover from the preview",
       "sha": "3626140",
@@ -187,22 +203,6 @@ window.GITHUB_DATA = {
       "title": "Release 0.3.0: FAT/exFAT recovery, background health checks, BitLocker, Windows fixes",
       "sha": "b0944d7",
       "url": "https://github.com/jerryl-creator/diskscope/commit/b0944d730127c75ef2a3b9bb4f4a7cef717bc3d0"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T05:06:57",
-      "title": "NVMe: reject invalid Identify Controller data (TRIM shown as \"No\")",
-      "sha": "cfb1dec",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/cfb1dec7f03507227c6d6092a66d6124e723182b"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T04:55:04",
-      "title": "Self-test: read only the test files' MFT records (record reuse race)",
-      "sha": "6efd205",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/6efd205dfb1658981f92d145a3f25c66b0c66793"
     },
     {
       "kind": "release",
