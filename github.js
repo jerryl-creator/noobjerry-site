@@ -16,7 +16,7 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "homepage": "",
       "release": {
         "tag": "v0.4.1",
@@ -57,6 +57,22 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-10T09:42:43",
+      "title": "NTFS: overlap MFT reads with each other and with parsing",
+      "sha": "decabed",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/decabed508f311b35d8a2c85f6edc9efc57ba7b2"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-10T09:11:55",
+      "title": "Recover files: time left, remembered Save to, click tests",
+      "sha": "71c1960",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/71c1960020c5f7405879e892b41c4c25a6c22305"
+    },
     {
       "kind": "commit",
       "repo": "diskscope",
@@ -180,14 +196,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/diskscope/commit/a80e60e190f23f06c679b95d1c5a0fc928d07345"
     },
     {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T05:33:07",
-      "title": "Previews in Recover files; SmartScreen note",
-      "sha": "26f7248",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/26f7248a8ff241d4b55cedd6264cb5c2c7868bcb"
-    },
-    {
       "kind": "release",
       "repo": "diskscope",
       "date": "2026-12-08T05:17:43",
@@ -195,14 +203,6 @@ window.GITHUB_DATA = {
       "tag": "v0.3.0",
       "text": "cards), next to NTFS: deleted files are found with their long names and",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.3.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T05:09:01",
-      "title": "Release 0.3.0: FAT/exFAT recovery, background health checks, BitLocker, Windows fixes",
-      "sha": "b0944d7",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/b0944d730127c75ef2a3b9bb4f4a7cef717bc3d0"
     },
     {
       "kind": "release",
