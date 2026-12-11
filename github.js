@@ -16,12 +16,12 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "homepage": "",
       "release": {
-        "tag": "v0.4.1",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.1",
-        "date": "2026-12-08"
+        "tag": "v0.5.0",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.5.0",
+        "date": "2026-12-11"
       }
     },
     {
@@ -57,6 +57,79 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T07:23:28",
+      "title": "Clone: copy a whole drive onto another, checked",
+      "sha": "087582a",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/087582af69da55e4509a1123e1f0177ded6b5b29"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T06:55:18",
+      "title": "Release notes: one line per bullet",
+      "sha": "84f88ad",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/84f88ad8bdf5f99a4b8a088405a3c2dfc6eacd99"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T06:33:53",
+      "title": "Guided start: what would you like to do?",
+      "sha": "45ffee3",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/45ffee3bd89da7bf1473cddd4f1a843f0b334efc"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T06:26:45",
+      "title": "Layered look and hero answers on the main pages",
+      "sha": "f2fbc81",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/f2fbc8159e4eacd586d10595eb79c8f3d214731b"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T06:15:50",
+      "title": "One look across the app: callouts, short intros, assistant icons",
+      "sha": "bc771d0",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/bc771d04f9000acef659aff38085548e95539ddf"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T06:04:42",
+      "title": "Recover files: three steps, choice cards, callouts and condition pills",
+      "sha": "4450c0a",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/4450c0ae1a70ca46b938a243f3c9cdfc67c03e88"
+    },
+    {
+      "kind": "release",
+      "repo": "diskscope",
+      "date": "2026-12-11T05:28:28",
+      "title": "v0.5.0",
+      "tag": "v0.5.0",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.5.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T05:20:53",
+      "title": "Release 0.5.0",
+      "sha": "19b203f",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/19b203fb788c75234f4967854bd49eaaec231987"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T05:10:51",
+      "title": "SMART: a virtual disk has no SMART data, not a fault",
+      "sha": "8675ea1",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/8675ea1ade002e85afd04025a6e4bfa874d1d8b0"
+    },
     {
       "kind": "commit",
       "repo": "diskscope",
@@ -123,14 +196,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/diskscope/commit/97dca0fc118f6028a72c8a40c165f2809691cffd"
     },
     {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T10:36:12",
-      "title": "Release: description from the CHANGELOG.md section",
-      "sha": "75fb795",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/75fb795689f8a94ae0c6908c90ec2b42ff1aee81"
-    },
-    {
       "kind": "release",
       "repo": "diskscope",
       "date": "2026-12-08T09:06:54",
@@ -138,62 +203,6 @@ window.GITHUB_DATA = {
       "tag": "v0.4.0",
       "text": "otherwise, and a verdict on whether the content still matches the name",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T08:57:43",
-      "title": "Release 0.4.0",
-      "sha": "e5d3e40",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/e5d3e4090aac8185d2aeac30f472299cc43be642"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T07:29:29",
-      "title": "Recover files: content check marks, type chips, pinned action bar",
-      "sha": "4757622",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/475762272f75241cf0e4d7073455ec17d09b41f1"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T06:29:43",
-      "title": "GUI: Recovery pages and Health history scroll",
-      "sha": "43a5b9d",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/43a5b9de06cfe68d3252ed1d79bd4ff744e34192"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T06:10:40",
-      "title": "Carving: name photos by capture date, search free space only; provenance",
-      "sha": "473a207",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/473a20750d337d021fc2814d480b15515b659e9e"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T05:48:24",
-      "title": "README and changelog: previews, content search, new screenshots",
-      "sha": "91963da",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/91963da4d2c89873a08c6c0f84a18163a8d52778"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T05:48:06",
-      "title": "README screenshots: Recover files with a preview, Health history",
-      "sha": "3c30045",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/3c3004537fffb954a150aafdc944cca0559f7682"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T05:40:00",
-      "title": "File carving: Search by content in Recover files",
-      "sha": "a80e60e",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/a80e60e190f23f06c679b95d1c5a0fc928d07345"
     },
     {
       "kind": "release",
@@ -376,14 +385,6 @@ window.GITHUB_DATA = {
       "title": "Nyanspect 2.0.0: README, screenshots and version",
       "sha": "41a7e17",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/41a7e175c2c6e6d34cd6a69c323c10efdb783008"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T03:02:18",
-      "title": "Top bar: sun / moon button to switch between dark and light",
-      "sha": "8421a15",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/8421a154908a44e594e36e0c8eb18fb41072c4e8"
     }
   ]
 };
