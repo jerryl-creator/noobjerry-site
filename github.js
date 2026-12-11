@@ -19,8 +19,8 @@ window.GITHUB_DATA = {
       "updated": "2026-12-11",
       "homepage": "",
       "release": {
-        "tag": "v0.5.0",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.5.0",
+        "tag": "v0.6.0",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.6.0",
         "date": "2026-12-11"
       }
     },
@@ -57,6 +57,47 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T10:02:46",
+      "title": "Desktop app in Simplified Chinese, Traditional Chinese and Malay",
+      "sha": "2bc374b",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/2bc374be4329b4cff534417bc781079aabf2817e"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T08:55:02",
+      "title": "Changelog: the start screen has four choices",
+      "sha": "4dd01fb",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/4dd01fbd25f6e02a9eac82d0d280da8267a2a842"
+    },
+    {
+      "kind": "release",
+      "repo": "diskscope",
+      "date": "2026-12-11T08:54:45",
+      "title": "v0.6.0",
+      "tag": "v0.6.0",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.6.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T08:46:32",
+      "title": "Release 0.6.0",
+      "sha": "3d3d179",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/3d3d17975e6b83a5b89d395dab98c494b12eb4e4"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-11T08:10:45",
+      "title": "Use less memory on big jobs",
+      "sha": "4237df9",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/4237df93d792309db32ae720431f3d8ac7a3fa4d"
+    },
     {
       "kind": "commit",
       "repo": "diskscope",
@@ -155,22 +196,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/diskscope/commit/35e48588ad484593d8183388b21db2b8b0dd9f1b"
     },
     {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-09T04:30:29",
-      "title": "Faster search by content and Recover files list",
-      "sha": "8c9383d",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/8c9383dc110e28c498ef7f25f9a9503e761a14ef"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-09T03:16:15",
-      "title": "Recover files: photo grid, sortable columns, recover from the preview",
-      "sha": "3626140",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/3626140e472db9e1cb880ea58f59c80e6b30db29"
-    },
-    {
       "kind": "release",
       "repo": "diskscope",
       "date": "2026-12-08T11:04:15",
@@ -178,22 +203,6 @@ window.GITHUB_DATA = {
       "tag": "v0.4.1",
       "text": "its end overwritten, a RIFF or BMP header with a wrong size) no longer",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.1"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T10:54:29",
-      "title": "Release 0.4.1",
-      "sha": "7740072",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/774007280cc8906aed3d1a6bb0e5a90a40414fff"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-08T10:47:52",
-      "title": "Search by content and Recover files: fixes from a review",
-      "sha": "97dca0f",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/97dca0fc118f6028a72c8a40c165f2809691cffd"
     },
     {
       "kind": "release",
@@ -377,14 +386,6 @@ window.GITHUB_DATA = {
       "tag": "v2.0.0",
       "text": "Nyanspect now tests a computer from top to bottom: battery, keyboard, mouse, controller, screen, speakers, microphone and webcam. It ends with a report you can copy or save. It's handy before buying…",
       "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T03:10:29",
-      "title": "Nyanspect 2.0.0: README, screenshots and version",
-      "sha": "41a7e17",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/41a7e175c2c6e6d34cd6a69c323c10efdb783008"
     }
   ]
 };
