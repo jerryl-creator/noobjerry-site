@@ -16,7 +16,7 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "homepage": "",
       "release": {
         "tag": "v0.6.0",
@@ -57,6 +57,14 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-12T07:26:16",
+      "title": "Repair bad sectors: write unreadable sectors so the drive remaps them",
+      "sha": "dc5b420",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/dc5b420a003c644756fac87925f09f077ee8c53a"
+    },
     {
       "kind": "commit",
       "repo": "diskscope",
@@ -186,14 +194,6 @@ window.GITHUB_DATA = {
       "title": "Recover files: time left, remembered Save to, click tests",
       "sha": "71c1960",
       "url": "https://github.com/jerryl-creator/diskscope/commit/71c1960020c5f7405879e892b41c4c25a6c22305"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-09T05:18:08",
-      "title": "Self-test: timing breakdown of the NTFS file list",
-      "sha": "35e4858",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/35e48588ad484593d8183388b21db2b8b0dd9f1b"
     },
     {
       "kind": "release",
