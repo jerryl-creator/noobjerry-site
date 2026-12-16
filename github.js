@@ -5,8 +5,8 @@ window.GITHUB_DATA = {
   "url": "https://github.com/jerryl-creator",
   "projects": [
     {
-      "name": "diskscope",
-      "url": "https://github.com/jerryl-creator/diskscope",
+      "name": "disksight",
+      "url": "https://github.com/jerryl-creator/disksight",
       "description": "Disk usage, SMART health, speed tests, partition editing and data recovery for Linux and Windows. GUI + TUI, in Rust.",
       "language": "Rust",
       "stars": 0,
@@ -20,7 +20,7 @@ window.GITHUB_DATA = {
       "homepage": "",
       "release": {
         "tag": "v0.7.0",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.7.0",
+        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.7.0",
         "date": "2026-12-16"
       }
     },
@@ -58,196 +58,196 @@ window.GITHUB_DATA = {
   ],
   "changelog": [
     {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-16T08:37:07",
+      "title": "Links: the repository is now jerryl-creator/disksight",
+      "sha": "75eb567",
+      "url": "https://github.com/jerryl-creator/disksight/commit/75eb567335b6e17f1617e279c3f63649809c93b3"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-16T08:32:28",
+      "title": "Rename diskscope to DiskSight",
+      "sha": "f9e3bb6",
+      "url": "https://github.com/jerryl-creator/disksight/commit/f9e3bb6481095ebf9663862c09dabc26e5682746"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-16T08:17:53",
+      "title": "Faster start, less memory, no stutter after scans",
+      "sha": "58076c0",
+      "url": "https://github.com/jerryl-creator/disksight/commit/58076c0316f03b172915e333c014225dc9f97641"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-16T07:45:23",
+      "title": "Recover files from ext2/3/4",
+      "sha": "110b03e",
+      "url": "https://github.com/jerryl-creator/disksight/commit/110b03ef44795019bfa5c6953dd11079d1eb186d"
+    },
+    {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-16T04:52:40",
       "title": "v0.7.0",
       "tag": "v0.7.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.7.0"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.7.0"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-16T04:44:14",
       "title": "Release 0.7.0",
       "sha": "85749df",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/85749df7954f8c88706e490adab62eaade06306a"
+      "url": "https://github.com/jerryl-creator/disksight/commit/85749df7954f8c88706e490adab62eaade06306a"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-16T04:38:43",
       "title": "USB: try every bridge for rebranded enclosures; require SMART",
       "sha": "c679dd4",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/c679dd48d2eb29f008ff446859a699d62cdd9cbc"
+      "url": "https://github.com/jerryl-creator/disksight/commit/c679dd48d2eb29f008ff446859a699d62cdd9cbc"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-16T04:31:17",
       "title": "TUI test: give the lost-partition scan up to 30 s on slow CI runners",
       "sha": "8c92157",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/8c921575da72630234a20d19ac35130fe6f9ab43"
+      "url": "https://github.com/jerryl-creator/disksight/commit/8c921575da72630234a20d19ac35130fe6f9ab43"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-16T04:16:19",
       "title": "SMART and drive details through USB enclosures",
       "sha": "87df6eb",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/87df6ebe4bae32b48d2f2dd8babd0394cdef3d65"
+      "url": "https://github.com/jerryl-creator/disksight/commit/87df6ebe4bae32b48d2f2dd8babd0394cdef3d65"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-12T07:26:16",
       "title": "Repair bad sectors: write unreadable sectors so the drive remaps them",
       "sha": "dc5b420",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/dc5b420a003c644756fac87925f09f077ee8c53a"
+      "url": "https://github.com/jerryl-creator/disksight/commit/dc5b420a003c644756fac87925f09f077ee8c53a"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T10:02:46",
       "title": "Desktop app in Simplified Chinese, Traditional Chinese and Malay",
       "sha": "2bc374b",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/2bc374be4329b4cff534417bc781079aabf2817e"
+      "url": "https://github.com/jerryl-creator/disksight/commit/2bc374be4329b4cff534417bc781079aabf2817e"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T08:55:02",
       "title": "Changelog: the start screen has four choices",
       "sha": "4dd01fb",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/4dd01fbd25f6e02a9eac82d0d280da8267a2a842"
+      "url": "https://github.com/jerryl-creator/disksight/commit/4dd01fbd25f6e02a9eac82d0d280da8267a2a842"
     },
     {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T08:54:45",
       "title": "v0.6.0",
       "tag": "v0.6.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.6.0"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.6.0"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T08:46:32",
       "title": "Release 0.6.0",
       "sha": "3d3d179",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/3d3d17975e6b83a5b89d395dab98c494b12eb4e4"
+      "url": "https://github.com/jerryl-creator/disksight/commit/3d3d17975e6b83a5b89d395dab98c494b12eb4e4"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T08:10:45",
       "title": "Use less memory on big jobs",
       "sha": "4237df9",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/4237df93d792309db32ae720431f3d8ac7a3fa4d"
+      "url": "https://github.com/jerryl-creator/disksight/commit/4237df93d792309db32ae720431f3d8ac7a3fa4d"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T07:23:28",
       "title": "Clone: copy a whole drive onto another, checked",
       "sha": "087582a",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/087582af69da55e4509a1123e1f0177ded6b5b29"
+      "url": "https://github.com/jerryl-creator/disksight/commit/087582af69da55e4509a1123e1f0177ded6b5b29"
     },
     {
       "kind": "commit",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T06:55:18",
       "title": "Release notes: one line per bullet",
       "sha": "84f88ad",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/84f88ad8bdf5f99a4b8a088405a3c2dfc6eacd99"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-11T06:33:53",
-      "title": "Guided start: what would you like to do?",
-      "sha": "45ffee3",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/45ffee3bd89da7bf1473cddd4f1a843f0b334efc"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-11T06:26:45",
-      "title": "Layered look and hero answers on the main pages",
-      "sha": "f2fbc81",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/f2fbc8159e4eacd586d10595eb79c8f3d214731b"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-11T06:15:50",
-      "title": "One look across the app: callouts, short intros, assistant icons",
-      "sha": "bc771d0",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/bc771d04f9000acef659aff38085548e95539ddf"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-11T06:04:42",
-      "title": "Recover files: three steps, choice cards, callouts and condition pills",
-      "sha": "4450c0a",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/4450c0ae1a70ca46b938a243f3c9cdfc67c03e88"
+      "url": "https://github.com/jerryl-creator/disksight/commit/84f88ad8bdf5f99a4b8a088405a3c2dfc6eacd99"
     },
     {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-11T05:28:28",
       "title": "v0.5.0",
       "tag": "v0.5.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.5.0"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.5.0"
     },
     {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-08T11:04:15",
       "title": "v0.4.1",
       "tag": "v0.4.1",
       "text": "its end overwritten, a RIFF or BMP header with a wrong size) no longer",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.1"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.4.1"
     },
     {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-08T09:06:54",
       "title": "v0.4.0",
       "tag": "v0.4.0",
       "text": "otherwise, and a verdict on whether the content still matches the name",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.4.0"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.4.0"
     },
     {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-08T05:17:43",
       "title": "v0.3.0",
       "tag": "v0.3.0",
       "text": "cards), next to NTFS: deleted files are found with their long names and",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.3.0"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.3.0"
     },
     {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-03T09:26:35",
       "title": "v0.2.0",
       "tag": "v0.2.0",
       "text": "new History page charts temperature, wear, spare and error counters, and",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.2.0"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.2.0"
     },
     {
       "kind": "release",
-      "repo": "diskscope",
+      "repo": "disksight",
       "date": "2026-12-03T07:05:32",
       "title": "v0.1.1",
       "tag": "v0.1.1",
       "text": "or newer, so they run on Ubuntu 22.04+, Debian 12+ and Fedora 36+.",
-      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.1.1"
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.1.1"
     },
     {
       "kind": "commit",
