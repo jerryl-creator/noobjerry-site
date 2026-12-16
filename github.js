@@ -16,12 +16,12 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-12",
+      "updated": "2026-12-16",
       "homepage": "",
       "release": {
-        "tag": "v0.6.0",
-        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.6.0",
-        "date": "2026-12-11"
+        "tag": "v0.7.0",
+        "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.7.0",
+        "date": "2026-12-16"
       }
     },
     {
@@ -57,6 +57,47 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "release",
+      "repo": "diskscope",
+      "date": "2026-12-16T04:52:40",
+      "title": "v0.7.0",
+      "tag": "v0.7.0",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.7.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-16T04:44:14",
+      "title": "Release 0.7.0",
+      "sha": "85749df",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/85749df7954f8c88706e490adab62eaade06306a"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-16T04:38:43",
+      "title": "USB: try every bridge for rebranded enclosures; require SMART",
+      "sha": "c679dd4",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/c679dd48d2eb29f008ff446859a699d62cdd9cbc"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-16T04:31:17",
+      "title": "TUI test: give the lost-partition scan up to 30 s on slow CI runners",
+      "sha": "8c92157",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/8c921575da72630234a20d19ac35130fe6f9ab43"
+    },
+    {
+      "kind": "commit",
+      "repo": "diskscope",
+      "date": "2026-12-16T04:16:19",
+      "title": "SMART and drive details through USB enclosures",
+      "sha": "87df6eb",
+      "url": "https://github.com/jerryl-creator/diskscope/commit/87df6ebe4bae32b48d2f2dd8babd0394cdef3d65"
+    },
     {
       "kind": "commit",
       "repo": "diskscope",
@@ -162,38 +203,6 @@ window.GITHUB_DATA = {
       "tag": "v0.5.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/diskscope/releases/tag/v0.5.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-11T05:20:53",
-      "title": "Release 0.5.0",
-      "sha": "19b203f",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/19b203fb788c75234f4967854bd49eaaec231987"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-11T05:10:51",
-      "title": "SMART: a virtual disk has no SMART data, not a fault",
-      "sha": "8675ea1",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/8675ea1ade002e85afd04025a6e4bfa874d1d8b0"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-10T09:42:43",
-      "title": "NTFS: overlap MFT reads with each other and with parsing",
-      "sha": "decabed",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/decabed508f311b35d8a2c85f6edc9efc57ba7b2"
-    },
-    {
-      "kind": "commit",
-      "repo": "diskscope",
-      "date": "2026-12-10T09:11:55",
-      "title": "Recover files: time left, remembered Save to, click tests",
-      "sha": "71c1960",
-      "url": "https://github.com/jerryl-creator/diskscope/commit/71c1960020c5f7405879e892b41c4c25a6c22305"
     },
     {
       "kind": "release",
@@ -377,15 +386,6 @@ window.GITHUB_DATA = {
       "title": "Serial number on Home, centred copy button, no ¥ for \\ on Windows",
       "sha": "c0e45a3",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/c0e45a3d595e24304218334ee63da8685b4bf5c7"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-28T03:22:50",
-      "title": "Nyanspect v2.0.0",
-      "tag": "v2.0.0",
-      "text": "Nyanspect now tests a computer from top to bottom: battery, keyboard, mouse, controller, screen, speakers, microphone and webcam. It ends with a report you can copy or save. It's handy before buying…",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.0"
     }
   ]
 };
