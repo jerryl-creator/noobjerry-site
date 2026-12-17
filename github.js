@@ -19,8 +19,8 @@ window.GITHUB_DATA = {
       "updated": "2026-12-17",
       "homepage": "",
       "release": {
-        "tag": "v0.8.0",
-        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.8.0",
+        "tag": "v0.9.0",
+        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.9.0",
         "date": "2026-12-17"
       }
     },
@@ -57,6 +57,23 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-17T07:53:22",
+      "title": "v0.9.0",
+      "tag": "v0.9.0",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.9.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T07:41:38",
+      "title": "Release 0.9.0",
+      "sha": "1818cd2",
+      "url": "https://github.com/jerryl-creator/disksight/commit/1818cd274a74eba5246a9dd8cc120411935b783a"
+    },
     {
       "kind": "commit",
       "repo": "disksight",
@@ -177,14 +194,6 @@ window.GITHUB_DATA = {
       "title": "Rename diskscope to DiskSight",
       "sha": "f9e3bb6",
       "url": "https://github.com/jerryl-creator/disksight/commit/f9e3bb6481095ebf9663862c09dabc26e5682746"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T08:17:53",
-      "title": "Faster start, less memory, no stutter after scans",
-      "sha": "58076c0",
-      "url": "https://github.com/jerryl-creator/disksight/commit/58076c0316f03b172915e333c014225dc9f97641"
     },
     {
       "kind": "release",
@@ -379,14 +388,6 @@ window.GITHUB_DATA = {
       "title": "Layout fixes found at 150% scaling and in other languages",
       "sha": "6bb02fe",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/6bb02fe88b55485b6f86a3b51cc8b172b9d89cc1"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T03:52:37",
-      "title": "CI: update GitHub actions to their Node 24 versions",
-      "sha": "0941258",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/094125859efc7a1f75c1b309686b02cc0f8cc78f"
     }
   ]
 };
