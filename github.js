@@ -16,12 +16,12 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "homepage": "",
       "release": {
-        "tag": "v0.7.0",
-        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.7.0",
-        "date": "2026-12-16"
+        "tag": "v0.8.0",
+        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.8.0",
+        "date": "2026-12-17"
       }
     },
     {
@@ -60,6 +60,111 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "disksight",
+      "date": "2026-12-17T07:13:42",
+      "title": "Changelog: Windows volume flush before table writes",
+      "sha": "a18f51a",
+      "url": "https://github.com/jerryl-creator/disksight/commit/a18f51ad1548dc8805dfc46216cebb53ce73eec5"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T07:10:36",
+      "title": "Windows: flush, lock and dismount a disk's volumes before writing its table",
+      "sha": "aaeea7f",
+      "url": "https://github.com/jerryl-creator/disksight/commit/aaeea7f3b943fbdf2bdb7ad6a96dd9389b24ce54"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T07:06:36",
+      "title": "Windows grow test: flush the volume, list files before and after",
+      "sha": "931203b",
+      "url": "https://github.com/jerryl-creator/disksight/commit/931203bc51701bc592ba0fbef4e7e7fcb24f8807"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T07:03:19",
+      "title": "CI also runs on ci/ branches",
+      "sha": "3bcd5fc",
+      "url": "https://github.com/jerryl-creator/disksight/commit/3bcd5fc0e13e463d498f52dd7a152381c34cd094"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T07:03:07",
+      "title": "Windows CI test for filesystem growing; find .exe tools",
+      "sha": "c7f85fb",
+      "url": "https://github.com/jerryl-creator/disksight/commit/c7f85fb4f8385af3b7eab7d15317b46219a29ede"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T06:40:39",
+      "title": "Filesystem grow tests remove their folders",
+      "sha": "9e9bfef",
+      "url": "https://github.com/jerryl-creator/disksight/commit/9e9bfefaf193adfaf46712cc1e51c50841ccbfd6"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T06:38:46",
+      "title": "Filesystem grow: wait for the loop device to detach",
+      "sha": "c874837",
+      "url": "https://github.com/jerryl-creator/disksight/commit/c874837bf04e54f0be03bec43e68118a80870d0d"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T06:37:40",
+      "title": "Grow the filesystem after growing its partition",
+      "sha": "ce90405",
+      "url": "https://github.com/jerryl-creator/disksight/commit/ce90405fc0c6dd40f211d8bb12e7d6533dec1d44"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T05:44:15",
+      "title": "RAW carving: checked on real camera files",
+      "sha": "49b49b3",
+      "url": "https://github.com/jerryl-creator/disksight/commit/49b49b36dc53a2b68dcdcf3341b5ea47eb77d835"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T05:31:38",
+      "title": "Search by content finds camera RAW files",
+      "sha": "c10cca8",
+      "url": "https://github.com/jerryl-creator/disksight/commit/c10cca84501a1415f641879aff8aa825ff4feda4"
+    },
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-17T05:07:05",
+      "title": "v0.8.0",
+      "tag": "v0.8.0",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.8.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T04:55:15",
+      "title": "Release 0.8.0",
+      "sha": "a946fe8",
+      "url": "https://github.com/jerryl-creator/disksight/commit/a946fe82868c78ddd8a72a24b398a494eb231769"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-17T04:55:15",
+      "title": "Sidebar says DiskSight; screenshots with the new name",
+      "sha": "cf503ff",
+      "url": "https://github.com/jerryl-creator/disksight/commit/cf503ff89abc58fe73e2ddc8a5bc9404fac22325"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
       "date": "2026-12-16T08:37:07",
       "title": "Links: the repository is now jerryl-creator/disksight",
       "sha": "75eb567",
@@ -82,14 +187,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/disksight/commit/58076c0316f03b172915e333c014225dc9f97641"
     },
     {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T07:45:23",
-      "title": "Recover files from ext2/3/4",
-      "sha": "110b03e",
-      "url": "https://github.com/jerryl-creator/disksight/commit/110b03ef44795019bfa5c6953dd11079d1eb186d"
-    },
-    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-16T04:52:40",
@@ -99,62 +196,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.7.0"
     },
     {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T04:44:14",
-      "title": "Release 0.7.0",
-      "sha": "85749df",
-      "url": "https://github.com/jerryl-creator/disksight/commit/85749df7954f8c88706e490adab62eaade06306a"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T04:38:43",
-      "title": "USB: try every bridge for rebranded enclosures; require SMART",
-      "sha": "c679dd4",
-      "url": "https://github.com/jerryl-creator/disksight/commit/c679dd48d2eb29f008ff446859a699d62cdd9cbc"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T04:31:17",
-      "title": "TUI test: give the lost-partition scan up to 30 s on slow CI runners",
-      "sha": "8c92157",
-      "url": "https://github.com/jerryl-creator/disksight/commit/8c921575da72630234a20d19ac35130fe6f9ab43"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T04:16:19",
-      "title": "SMART and drive details through USB enclosures",
-      "sha": "87df6eb",
-      "url": "https://github.com/jerryl-creator/disksight/commit/87df6ebe4bae32b48d2f2dd8babd0394cdef3d65"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-12T07:26:16",
-      "title": "Repair bad sectors: write unreadable sectors so the drive remaps them",
-      "sha": "dc5b420",
-      "url": "https://github.com/jerryl-creator/disksight/commit/dc5b420a003c644756fac87925f09f077ee8c53a"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-11T10:02:46",
-      "title": "Desktop app in Simplified Chinese, Traditional Chinese and Malay",
-      "sha": "2bc374b",
-      "url": "https://github.com/jerryl-creator/disksight/commit/2bc374be4329b4cff534417bc781079aabf2817e"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-11T08:55:02",
-      "title": "Changelog: the start screen has four choices",
-      "sha": "4dd01fb",
-      "url": "https://github.com/jerryl-creator/disksight/commit/4dd01fbd25f6e02a9eac82d0d280da8267a2a842"
-    },
-    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-11T08:54:45",
@@ -162,38 +203,6 @@ window.GITHUB_DATA = {
       "tag": "v0.6.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.6.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-11T08:46:32",
-      "title": "Release 0.6.0",
-      "sha": "3d3d179",
-      "url": "https://github.com/jerryl-creator/disksight/commit/3d3d17975e6b83a5b89d395dab98c494b12eb4e4"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-11T08:10:45",
-      "title": "Use less memory on big jobs",
-      "sha": "4237df9",
-      "url": "https://github.com/jerryl-creator/disksight/commit/4237df93d792309db32ae720431f3d8ac7a3fa4d"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-11T07:23:28",
-      "title": "Clone: copy a whole drive onto another, checked",
-      "sha": "087582a",
-      "url": "https://github.com/jerryl-creator/disksight/commit/087582af69da55e4509a1123e1f0177ded6b5b29"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-11T06:55:18",
-      "title": "Release notes: one line per bullet",
-      "sha": "84f88ad",
-      "url": "https://github.com/jerryl-creator/disksight/commit/84f88ad8bdf5f99a4b8a088405a3c2dfc6eacd99"
     },
     {
       "kind": "release",
@@ -378,14 +387,6 @@ window.GITHUB_DATA = {
       "title": "CI: update GitHub actions to their Node 24 versions",
       "sha": "0941258",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/094125859efc7a1f75c1b309686b02cc0f8cc78f"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T03:42:04",
-      "title": "Serial number on Home, centred copy button, no ¥ for \\ on Windows",
-      "sha": "c0e45a3",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/c0e45a3d595e24304218334ee63da8685b4bf5c7"
     }
   ]
 };
