@@ -3,6 +3,16 @@
 // (entries there win). To hide one, add its ID to hideVideos in content.js.
 window.AUTO_VIDEOS = [
   {
+    "title": "Against the Tide - Cartethyia EP - Wuthering Waves (with Full Lyrics)",
+    "date": "2026-12-17",
+    "tags": [
+      "wuthering waves"
+    ],
+    "youtubeId": "bC3wVi2wg1U",
+    "description": "Assisted by Claude Code with OpenFilm Skill.",
+    "short": false
+  },
+  {
     "title": "wmmtd.xyz - C1 Outward (TA) - Gameplay",
     "date": "2026-11-30",
     "tags": [
