@@ -16,12 +16,12 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "homepage": "",
       "release": {
-        "tag": "v0.9.0",
-        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.9.0",
-        "date": "2026-12-17"
+        "tag": "v0.10.0",
+        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.0",
+        "date": "2026-12-18"
       }
     },
     {
@@ -60,99 +60,149 @@ window.GITHUB_DATA = {
     {
       "kind": "release",
       "repo": "disksight",
+      "date": "2026-12-18T07:04:35",
+      "title": "v0.10.0",
+      "tag": "v0.10.0",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T06:50:10",
+      "title": "Merge pull request #3: DiskSight 0.10.0, the new app",
+      "sha": "f67ea04",
+      "url": "https://github.com/jerryl-creator/disksight/commit/f67ea041963cacf3c011ef6cf524e3597be03a24"
+    },
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-18T05:22:21",
+      "title": "v0.10.0-rc.1",
+      "tag": "v0.10.0-rc.1",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.0-rc.1"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T05:11:44",
+      "title": "release: a portable Windows .exe next to the installer",
+      "sha": "19935cd",
+      "url": "https://github.com/jerryl-creator/disksight/commit/19935cd1383fa530e361488c3c48a460e134f5b6"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T05:07:42",
+      "title": "release: publish v<ver>-rc.N tags as pre-releases",
+      "sha": "37a645c",
+      "url": "https://github.com/jerryl-creator/disksight/commit/37a645c7095926ab3bba025fac1198112e1b99bd"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T05:05:13",
+      "title": "app: \"Restart as admin\" in the drive rail and on Clone",
+      "sha": "3fce659",
+      "url": "https://github.com/jerryl-creator/disksight/commit/3fce659e2ba12a23d0a78f3c52c4baefc96cb1ad"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T04:58:01",
+      "title": "changelog: the Clone Windows/Linux choice",
+      "sha": "5b4e96c",
+      "url": "https://github.com/jerryl-creator/disksight/commit/5b4e96c1eaa5b5ad54f2a44e13205111cd62ce2e"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T04:54:20",
+      "title": "app: Clone starts with \"What do you want to clone? Windows, Linux or something else\"",
+      "sha": "0e03072",
+      "url": "https://github.com/jerryl-creator/disksight/commit/0e03072ecc8fcb66ddcec414460d5a9fd8f21384"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T04:43:42",
+      "title": "docs: retake the app screenshots for 0.10.0",
+      "sha": "271faf0",
+      "url": "https://github.com/jerryl-creator/disksight/commit/271faf07059909ef4ed6a3abdb798fb97da36daf"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T04:41:42",
+      "title": "docs: Partitions screenshot with the short demo path",
+      "sha": "612b185",
+      "url": "https://github.com/jerryl-creator/disksight/commit/612b18556641923bf531939155a46571652b42e2"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T04:37:40",
+      "title": "Release 0.10.0: new app screenshots, version and changelog",
+      "sha": "11cb0a7",
+      "url": "https://github.com/jerryl-creator/disksight/commit/11cb0a76a033b0c1f2b3b11e83760ce612355381"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T04:18:37",
+      "title": "release: ship the new app beside DiskSight Classic",
+      "sha": "c6a4927",
+      "url": "https://github.com/jerryl-creator/disksight/commit/c6a49270a45cf09afb11bc20cda6450497de2d95"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T04:06:56",
+      "title": "app: lighter polling, fixes for stale answers and drive refresh",
+      "sha": "eaa0c50",
+      "url": "https://github.com/jerryl-creator/disksight/commit/eaa0c50e965e1bc4cf578c243979998c7dc77060"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T03:10:03",
+      "title": "app: stop global styles reaching the treemap, ring, job tray and thumbnails",
+      "sha": "39e8950",
+      "url": "https://github.com/jerryl-creator/disksight/commit/39e89509cd03841a15f2a7d345675b61f68863d2"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T03:05:39",
+      "title": "app: inspector toggle at the header's right; debug demo that selects a partition",
+      "sha": "7784b35",
+      "url": "https://github.com/jerryl-creator/disksight/commit/7784b35efed8210808854bf4a7ae5c8d75865f29"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T02:59:47",
+      "title": "app: three-pane layout and a denser style",
+      "sha": "9da0cfd",
+      "url": "https://github.com/jerryl-creator/disksight/commit/9da0cfdc55d8e87f3f7754f595c1174873839312"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-18T02:11:02",
+      "title": "app: redesign the whole interface (top bar with page sub-menu)",
+      "sha": "f36a824",
+      "url": "https://github.com/jerryl-creator/disksight/commit/f36a824778bb290874f8e6aa1f148da7a8316194"
+    },
+    {
+      "kind": "release",
+      "repo": "disksight",
       "date": "2026-12-17T07:53:22",
       "title": "v0.9.0",
       "tag": "v0.9.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.9.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T07:41:38",
-      "title": "Release 0.9.0",
-      "sha": "1818cd2",
-      "url": "https://github.com/jerryl-creator/disksight/commit/1818cd274a74eba5246a9dd8cc120411935b783a"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T07:13:42",
-      "title": "Changelog: Windows volume flush before table writes",
-      "sha": "a18f51a",
-      "url": "https://github.com/jerryl-creator/disksight/commit/a18f51ad1548dc8805dfc46216cebb53ce73eec5"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T07:10:36",
-      "title": "Windows: flush, lock and dismount a disk's volumes before writing its table",
-      "sha": "aaeea7f",
-      "url": "https://github.com/jerryl-creator/disksight/commit/aaeea7f3b943fbdf2bdb7ad6a96dd9389b24ce54"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T07:06:36",
-      "title": "Windows grow test: flush the volume, list files before and after",
-      "sha": "931203b",
-      "url": "https://github.com/jerryl-creator/disksight/commit/931203bc51701bc592ba0fbef4e7e7fcb24f8807"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T07:03:19",
-      "title": "CI also runs on ci/ branches",
-      "sha": "3bcd5fc",
-      "url": "https://github.com/jerryl-creator/disksight/commit/3bcd5fc0e13e463d498f52dd7a152381c34cd094"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T07:03:07",
-      "title": "Windows CI test for filesystem growing; find .exe tools",
-      "sha": "c7f85fb",
-      "url": "https://github.com/jerryl-creator/disksight/commit/c7f85fb4f8385af3b7eab7d15317b46219a29ede"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T06:40:39",
-      "title": "Filesystem grow tests remove their folders",
-      "sha": "9e9bfef",
-      "url": "https://github.com/jerryl-creator/disksight/commit/9e9bfefaf193adfaf46712cc1e51c50841ccbfd6"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T06:38:46",
-      "title": "Filesystem grow: wait for the loop device to detach",
-      "sha": "c874837",
-      "url": "https://github.com/jerryl-creator/disksight/commit/c874837bf04e54f0be03bec43e68118a80870d0d"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T06:37:40",
-      "title": "Grow the filesystem after growing its partition",
-      "sha": "ce90405",
-      "url": "https://github.com/jerryl-creator/disksight/commit/ce90405fc0c6dd40f211d8bb12e7d6533dec1d44"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T05:44:15",
-      "title": "RAW carving: checked on real camera files",
-      "sha": "49b49b3",
-      "url": "https://github.com/jerryl-creator/disksight/commit/49b49b36dc53a2b68dcdcf3341b5ea47eb77d835"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T05:31:38",
-      "title": "Search by content finds camera RAW files",
-      "sha": "c10cca8",
-      "url": "https://github.com/jerryl-creator/disksight/commit/c10cca84501a1415f641879aff8aa825ff4feda4"
     },
     {
       "kind": "release",
@@ -162,38 +212,6 @@ window.GITHUB_DATA = {
       "tag": "v0.8.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.8.0"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T04:55:15",
-      "title": "Release 0.8.0",
-      "sha": "a946fe8",
-      "url": "https://github.com/jerryl-creator/disksight/commit/a946fe82868c78ddd8a72a24b398a494eb231769"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-17T04:55:15",
-      "title": "Sidebar says DiskSight; screenshots with the new name",
-      "sha": "cf503ff",
-      "url": "https://github.com/jerryl-creator/disksight/commit/cf503ff89abc58fe73e2ddc8a5bc9404fac22325"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T08:37:07",
-      "title": "Links: the repository is now jerryl-creator/disksight",
-      "sha": "75eb567",
-      "url": "https://github.com/jerryl-creator/disksight/commit/75eb567335b6e17f1617e279c3f63649809c93b3"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-16T08:32:28",
-      "title": "Rename diskscope to DiskSight",
-      "sha": "f9e3bb6",
-      "url": "https://github.com/jerryl-creator/disksight/commit/f9e3bb6481095ebf9663862c09dabc26e5682746"
     },
     {
       "kind": "release",
@@ -248,24 +266,6 @@ window.GITHUB_DATA = {
       "tag": "v0.3.0",
       "text": "cards), next to NTFS: deleted files are found with their long names and",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.3.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-03T09:26:35",
-      "title": "v0.2.0",
-      "tag": "v0.2.0",
-      "text": "new History page charts temperature, wear, spare and error counters, and",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.2.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-03T07:05:32",
-      "title": "v0.1.1",
-      "tag": "v0.1.1",
-      "text": "or newer, so they run on Ubuntu 22.04+, Debian 12+ and Fedora 36+.",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.1.1"
     },
     {
       "kind": "commit",
