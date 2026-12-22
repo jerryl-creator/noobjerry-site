@@ -16,7 +16,7 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "homepage": "",
       "release": {
         "tag": "v0.10.0",
@@ -57,6 +57,38 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T03:09:48",
+      "title": "Merge branch deps/vite8: Vite 8 and vite-plugin-svelte 7",
+      "sha": "9d9d3d0",
+      "url": "https://github.com/jerryl-creator/disksight/commit/9d9d3d00e9415baba89140fbe9ba001fc016bb7a"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T03:09:24",
+      "title": "app ui: Vite 8 and vite-plugin-svelte 7",
+      "sha": "52c2b7b",
+      "url": "https://github.com/jerryl-creator/disksight/commit/52c2b7bcfa4245f76284e07e2da752fb16dcaff7"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T02:56:25",
+      "title": "Merge pull request #6: actions/setup-node 7",
+      "sha": "e523557",
+      "url": "https://github.com/jerryl-creator/disksight/commit/e5235572252c4f8bba55d0be5ade30755813ff58"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T02:56:25",
+      "title": "Merge pull request #4: Rust minor and patch updates",
+      "sha": "50a72b5",
+      "url": "https://github.com/jerryl-creator/disksight/commit/50a72b55b3fdecdf284d67543caea56728c0b1b0"
+    },
     {
       "kind": "release",
       "repo": "disksight",
@@ -162,38 +194,6 @@ window.GITHUB_DATA = {
       "title": "app: lighter polling, fixes for stale answers and drive refresh",
       "sha": "eaa0c50",
       "url": "https://github.com/jerryl-creator/disksight/commit/eaa0c50e965e1bc4cf578c243979998c7dc77060"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T03:10:03",
-      "title": "app: stop global styles reaching the treemap, ring, job tray and thumbnails",
-      "sha": "39e8950",
-      "url": "https://github.com/jerryl-creator/disksight/commit/39e89509cd03841a15f2a7d345675b61f68863d2"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T03:05:39",
-      "title": "app: inspector toggle at the header's right; debug demo that selects a partition",
-      "sha": "7784b35",
-      "url": "https://github.com/jerryl-creator/disksight/commit/7784b35efed8210808854bf4a7ae5c8d75865f29"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T02:59:47",
-      "title": "app: three-pane layout and a denser style",
-      "sha": "9da0cfd",
-      "url": "https://github.com/jerryl-creator/disksight/commit/9da0cfdc55d8e87f3f7754f595c1174873839312"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T02:11:02",
-      "title": "app: redesign the whole interface (top bar with page sub-menu)",
-      "sha": "f36a824",
-      "url": "https://github.com/jerryl-creator/disksight/commit/f36a824778bb290874f8e6aa1f148da7a8316194"
     },
     {
       "kind": "release",
