@@ -19,9 +19,9 @@ window.GITHUB_DATA = {
       "updated": "2026-12-22",
       "homepage": "",
       "release": {
-        "tag": "v0.10.0",
-        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.0",
-        "date": "2026-12-18"
+        "tag": "v0.10.1",
+        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.1",
+        "date": "2026-12-22"
       }
     },
     {
@@ -57,6 +57,15 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-22T07:51:22",
+      "title": "v0.10.1",
+      "tag": "v0.10.1",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.1"
+    },
     {
       "kind": "commit",
       "repo": "disksight",
@@ -257,15 +266,6 @@ window.GITHUB_DATA = {
       "tag": "v0.4.0",
       "text": "otherwise, and a verdict on whether the content still matches the name",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.4.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-08T05:17:43",
-      "title": "v0.3.0",
-      "tag": "v0.3.0",
-      "text": "cards), next to NTFS: deleted files are found with their long names and",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.3.0"
     },
     {
       "kind": "commit",
