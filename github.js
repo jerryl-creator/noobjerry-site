@@ -7,7 +7,7 @@ window.GITHUB_DATA = {
     {
       "name": "disksight",
       "url": "https://github.com/jerryl-creator/disksight",
-      "description": "Disk usage, SMART health, speed tests, partition editing and data recovery for Linux and Windows. GUI + TUI, in Rust.",
+      "description": "Disk usage, health, partitions and recovery for Linux and Windows",
       "language": "Rust",
       "stars": 0,
       "topics": [
@@ -57,6 +57,46 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T06:59:34",
+      "title": "Release 0.10.1",
+      "sha": "4428e85",
+      "url": "https://github.com/jerryl-creator/disksight/commit/4428e85ce8229fa6b5cf1cf3a34aabd9e74bd3d2"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T06:44:53",
+      "title": "app: crash log and error box, classic --tab names, bug form",
+      "sha": "ef7c57e",
+      "url": "https://github.com/jerryl-creator/disksight/commit/ef7c57ee22a0d597fca160e386a97633f98c190b"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T06:01:23",
+      "title": "core: elevate tests' import is for the Linux-only test",
+      "sha": "b82318a",
+      "url": "https://github.com/jerryl-creator/disksight/commit/b82318af486c1fc015574458edf1824d79fdf115"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T05:52:02",
+      "title": "app: fix the daily health check and AppImage restart as admin",
+      "sha": "83bfb95",
+      "url": "https://github.com/jerryl-creator/disksight/commit/83bfb959069ac41fa9d66ab107cc0af78b4803cf"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T05:43:28",
+      "title": "docs: short README, details moved to docs/GUIDE.md",
+      "sha": "cd77f90",
+      "url": "https://github.com/jerryl-creator/disksight/commit/cd77f9032ee7df718830ab724e3b70680404c39a"
+    },
     {
       "kind": "commit",
       "repo": "disksight",
@@ -154,46 +194,6 @@ window.GITHUB_DATA = {
       "title": "app: Clone starts with \"What do you want to clone? Windows, Linux or something else\"",
       "sha": "0e03072",
       "url": "https://github.com/jerryl-creator/disksight/commit/0e03072ecc8fcb66ddcec414460d5a9fd8f21384"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T04:43:42",
-      "title": "docs: retake the app screenshots for 0.10.0",
-      "sha": "271faf0",
-      "url": "https://github.com/jerryl-creator/disksight/commit/271faf07059909ef4ed6a3abdb798fb97da36daf"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T04:41:42",
-      "title": "docs: Partitions screenshot with the short demo path",
-      "sha": "612b185",
-      "url": "https://github.com/jerryl-creator/disksight/commit/612b18556641923bf531939155a46571652b42e2"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T04:37:40",
-      "title": "Release 0.10.0: new app screenshots, version and changelog",
-      "sha": "11cb0a7",
-      "url": "https://github.com/jerryl-creator/disksight/commit/11cb0a76a033b0c1f2b3b11e83760ce612355381"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T04:18:37",
-      "title": "release: ship the new app beside DiskSight Classic",
-      "sha": "c6a4927",
-      "url": "https://github.com/jerryl-creator/disksight/commit/c6a49270a45cf09afb11bc20cda6450497de2d95"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T04:06:56",
-      "title": "app: lighter polling, fixes for stale answers and drive refresh",
-      "sha": "eaa0c50",
-      "url": "https://github.com/jerryl-creator/disksight/commit/eaa0c50e965e1bc4cf578c243979998c7dc77060"
     },
     {
       "kind": "release",
