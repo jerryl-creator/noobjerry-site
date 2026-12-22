@@ -58,6 +58,14 @@ window.GITHUB_DATA = {
   ],
   "changelog": [
     {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-22T10:02:55",
+      "title": "Remove DiskSight Classic; guard long jobs against internal errors",
+      "sha": "5f8a71f",
+      "url": "https://github.com/jerryl-creator/disksight/commit/5f8a71ff5d991e7a875a92e7a2527df8f150dcbd"
+    },
+    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-22T07:51:22",
@@ -195,14 +203,6 @@ window.GITHUB_DATA = {
       "title": "changelog: the Clone Windows/Linux choice",
       "sha": "5b4e96c",
       "url": "https://github.com/jerryl-creator/disksight/commit/5b4e96c1eaa5b5ad54f2a44e13205111cd62ce2e"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T04:54:20",
-      "title": "app: Clone starts with \"What do you want to clone? Windows, Linux or something else\"",
-      "sha": "0e03072",
-      "url": "https://github.com/jerryl-creator/disksight/commit/0e03072ecc8fcb66ddcec414460d5a9fd8f21384"
     },
     {
       "kind": "release",
