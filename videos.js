@@ -3,6 +3,16 @@
 // (entries there win). To hide one, add its ID to hideVideos in content.js.
 window.AUTO_VIDEOS = [
   {
+    "title": "Wuthering Waves 4.0 (PC) - Opening Sequences",
+    "date": "2026-12-22",
+    "tags": [
+      "wuthering waves"
+    ],
+    "youtubeId": "vrMoaj-Y_2g",
+    "description": "Enjoy the intro!",
+    "short": false
+  },
+  {
     "title": "Against the Tide - Cartethyia EP - Wuthering Waves (with Full Lyrics)",
     "date": "2026-12-17",
     "tags": [
