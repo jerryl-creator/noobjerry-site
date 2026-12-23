@@ -58,6 +58,32 @@ window.GITHUB_DATA = {
   ],
   "changelog": [
     {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-23T09:49:20",
+      "title": "v0.11.0-rc.2",
+      "tag": "v0.11.0-rc.2",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0-rc.2"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-23T09:24:29",
+      "title": "Keep the window responsive and stop needless redraws",
+      "sha": "4ef1102",
+      "url": "https://github.com/jerryl-creator/disksight/commit/4ef110264a89d5f91ebf7ebbe23d5469ca720952"
+    },
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-23T07:32:20",
+      "title": "v0.11.0-rc.1",
+      "tag": "v0.11.0-rc.1",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0-rc.1"
+    },
+    {
       "kind": "commit",
       "repo": "disksight",
       "date": "2026-12-23T07:19:55",
@@ -197,14 +223,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/disksight/commit/37a645c7095926ab3bba025fac1198112e1b99bd"
     },
     {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T05:05:13",
-      "title": "app: \"Restart as admin\" in the drive rail and on Clone",
-      "sha": "3fce659",
-      "url": "https://github.com/jerryl-creator/disksight/commit/3fce659e2ba12a23d0a78f3c52c4baefc96cb1ad"
-    },
-    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-17T07:53:22",
@@ -248,24 +266,6 @@ window.GITHUB_DATA = {
       "tag": "v0.5.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.5.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-08T11:04:15",
-      "title": "v0.4.1",
-      "tag": "v0.4.1",
-      "text": "its end overwritten, a RIFF or BMP header with a wrong size) no longer",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.4.1"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-08T09:06:54",
-      "title": "v0.4.0",
-      "tag": "v0.4.0",
-      "text": "otherwise, and a verdict on whether the content still matches the name",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.4.0"
     },
     {
       "kind": "commit",
