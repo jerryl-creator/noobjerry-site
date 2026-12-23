@@ -16,7 +16,7 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "homepage": "",
       "release": {
         "tag": "v0.10.1",
@@ -57,6 +57,14 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-23T07:19:55",
+      "title": "Release 0.11.0",
+      "sha": "141fe11",
+      "url": "https://github.com/jerryl-creator/disksight/commit/141fe11e7c3a49c24923110e41f8703b2bca7755"
+    },
     {
       "kind": "commit",
       "repo": "disksight",
@@ -195,14 +203,6 @@ window.GITHUB_DATA = {
       "title": "app: \"Restart as admin\" in the drive rail and on Clone",
       "sha": "3fce659",
       "url": "https://github.com/jerryl-creator/disksight/commit/3fce659e2ba12a23d0a78f3c52c4baefc96cb1ad"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T04:58:01",
-      "title": "changelog: the Clone Windows/Linux choice",
-      "sha": "5b4e96c",
-      "url": "https://github.com/jerryl-creator/disksight/commit/5b4e96c1eaa5b5ad54f2a44e13205111cd62ce2e"
     },
     {
       "kind": "release",
