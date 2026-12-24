@@ -16,12 +16,12 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "homepage": "",
       "release": {
-        "tag": "v0.10.1",
-        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.1",
-        "date": "2026-12-22"
+        "tag": "v0.11.0",
+        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0",
+        "date": "2026-12-24"
       }
     },
     {
@@ -57,6 +57,55 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-24T09:26:55",
+      "title": "Tell the user when a new version is out",
+      "sha": "73bfd4e",
+      "url": "https://github.com/jerryl-creator/disksight/commit/73bfd4e3c77ebd8e73251710fb03edded6306faf"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-24T09:19:42",
+      "title": "Dependabot: hold back TypeScript 7",
+      "sha": "abd10fd",
+      "url": "https://github.com/jerryl-creator/disksight/commit/abd10fd74c3eb4ace98182a06537489607ebb38e"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-24T09:19:42",
+      "title": "Merge Svelte 5.63.0 (Dependabot)",
+      "sha": "fb46402",
+      "url": "https://github.com/jerryl-creator/disksight/commit/fb464027000fec107904ae144db42e4d03ee5490"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-24T09:19:41",
+      "title": "Merge libc 0.2.192 (Dependabot)",
+      "sha": "2a502fe",
+      "url": "https://github.com/jerryl-creator/disksight/commit/2a502fe7ba1afb63d68bce3033ef678a11b5fac3"
+    },
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-24T09:00:54",
+      "title": "v0.11.0",
+      "tag": "v0.11.0",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-24T08:34:31",
+      "title": "Date the 0.11.0 release",
+      "sha": "06c059b",
+      "url": "https://github.com/jerryl-creator/disksight/commit/06c059b8ac66c09bce208c329b201a174c32e8db"
+    },
     {
       "kind": "release",
       "repo": "disksight",
@@ -165,22 +214,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/disksight/commit/52c2b7bcfa4245f76284e07e2da752fb16dcaff7"
     },
     {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-22T02:56:25",
-      "title": "Merge pull request #6: actions/setup-node 7",
-      "sha": "e523557",
-      "url": "https://github.com/jerryl-creator/disksight/commit/e5235572252c4f8bba55d0be5ade30755813ff58"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-22T02:56:25",
-      "title": "Merge pull request #4: Rust minor and patch updates",
-      "sha": "50a72b5",
-      "url": "https://github.com/jerryl-creator/disksight/commit/50a72b55b3fdecdf284d67543caea56728c0b1b0"
-    },
-    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-18T07:04:35",
@@ -190,14 +223,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.0"
     },
     {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T06:50:10",
-      "title": "Merge pull request #3: DiskSight 0.10.0, the new app",
-      "sha": "f67ea04",
-      "url": "https://github.com/jerryl-creator/disksight/commit/f67ea041963cacf3c011ef6cf524e3597be03a24"
-    },
-    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-18T05:22:21",
@@ -205,22 +230,6 @@ window.GITHUB_DATA = {
       "tag": "v0.10.0-rc.1",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.10.0-rc.1"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T05:11:44",
-      "title": "release: a portable Windows .exe next to the installer",
-      "sha": "19935cd",
-      "url": "https://github.com/jerryl-creator/disksight/commit/19935cd1383fa530e361488c3c48a460e134f5b6"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-18T05:07:42",
-      "title": "release: publish v<ver>-rc.N tags as pre-releases",
-      "sha": "37a645c",
-      "url": "https://github.com/jerryl-creator/disksight/commit/37a645c7095926ab3bba025fac1198112e1b99bd"
     },
     {
       "kind": "release",
@@ -257,15 +266,6 @@ window.GITHUB_DATA = {
       "tag": "v0.6.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.6.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-11T05:28:28",
-      "title": "v0.5.0",
-      "tag": "v0.5.0",
-      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.5.0"
     },
     {
       "kind": "commit",
