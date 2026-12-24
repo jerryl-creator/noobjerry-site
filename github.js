@@ -40,7 +40,7 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/nyanspect",
       "description": "Anime-styled hardware tester for keyboards (full layout + numpad), dead pixels and speakers. Rust + egui, Windows & Linux.",
       "language": "Rust",
-      "stars": 0,
+      "stars": 1,
       "topics": [
         "anime",
         "dead-pixel-test",
