@@ -60,6 +60,14 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "noobjerry-site",
+      "date": "2026-12-25T04:52:45",
+      "title": "Fall back properly when YouTube has no big thumbnail",
+      "sha": "4a775a2",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/4a775a26ab210c2bdb6e08e2c2e74b2eb4bcb178"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
       "date": "2026-12-25T04:51:30",
       "title": "Bug fixes and speed: top bar background, tall Shorts player, sharper featured image",
       "sha": "7f30fe6",
@@ -379,15 +387,6 @@ window.GITHUB_DATA = {
       "title": "Gamepad: 6-axis motion sensor test; vibration stops after one pulse",
       "sha": "f1f5a3f",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/f1f5a3f300564219ee4c82d93c33f17272337e3a"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-28T04:12:30",
-      "title": "Nyanspect v2.0.1",
-      "tag": "v2.0.1",
-      "text": "A small update to Nyanspect 2.0 with fixes found on real Windows PCs.",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.1"
     }
   ]
 };
