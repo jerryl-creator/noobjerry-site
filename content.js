@@ -48,18 +48,18 @@ window.SITE = {
     handle: "@noob_jerryl",
     url: "https://www.instagram.com/noob_jerryl",
     posts: [
+      { code: "DhVMcHAAIcY", type: "reel", date: "2026-12-24", image: "images/instagram/DhVMcHAAIcY.webp" },
+      { code: "DhUdf1Ig_7R", type: "reel", date: "2026-12-23", image: "images/instagram/DhUdf1Ig_7R.webp" },
+      { code: "DhPJE4DIPJm", type: "post", date: "2026-12-21", image: "images/instagram/DhPJE4DIPJm.webp" },
+      { code: "Dg85PcTgTIv", type: "reel", date: "2026-12-14", image: "images/instagram/Dg85PcTgTIv.webp" },
+      { code: "Dg5YcJnAIWy", type: "reel", date: "2026-12-13", image: "images/instagram/Dg5YcJnAIWy.webp" },
+      { code: "Dg3s6XWgekc", type: "reel", date: "2026-12-12", image: "images/instagram/Dg3s6XWgekc.webp" },
+      { code: "Dg0I8rQAOdd", type: "reel", date: "2026-12-11", image: "images/instagram/Dg0I8rQAOdd.webp" },
+      { code: "DgZn9ILAhe9", type: "reel", date: "2026-12-01", image: "images/instagram/DgZn9ILAhe9.webp" },
       { code: "DgRmcbvISr-", type: "post", date: "2026-11-27", image: "images/instagram/DgRmcbvISr-.jpg" },
       { code: "DgQMI9FPk64", type: "reel", date: "2026-11-27", image: "images/instagram/DgQMI9FPk64.jpg" },
       { code: "DgFa5P_AWCS", type: "reel", date: "2026-11-23", image: "images/instagram/DgFa5P_AWCS.jpg" },
-      { code: "Df94_HOGXur", type: "reel", date: "2026-11-20", image: "images/instagram/Df94_HOGXur.jpg" },
-      { code: "Df6dC5vGFJY", type: "post", date: "2026-11-18", image: "images/instagram/Df6dC5vGFJY.jpg" },
-      { code: "Df3zFotmMSY", type: "post", date: "2026-11-17", image: "images/instagram/Df3zFotmMSY.jpg" },
-      { code: "Df3xC2aGMp2", type: "post", date: "2026-11-17", image: "images/instagram/Df3xC2aGMp2.jpg" },
-      { code: "Df3owU8mNFY", type: "post", date: "2026-11-17", image: "images/instagram/Df3owU8mNFY.jpg" },
-      { code: "Df3aZ0yEkHA", type: "post", date: "2026-11-17", image: "images/instagram/Df3aZ0yEkHA.jpg" },
-      { code: "Df1S6mmGNZS", type: "post", date: "2026-11-16", image: "images/instagram/Df1S6mmGNZS.jpg" },
-      { code: "Df1NcGimL87", type: "post", date: "2026-11-16", image: "images/instagram/Df1NcGimL87.jpg" },
-      { code: "Df03F4jE9lZ", type: "post", date: "2026-11-16", image: "images/instagram/Df03F4jE9lZ.jpg" }
+      { code: "Df94_HOGXur", type: "reel", date: "2026-11-20", image: "images/instagram/Df94_HOGXur.jpg" }
     ]
   },
 
