@@ -81,8 +81,6 @@ img { max-width: 100%; height: auto; display: block; }
 .logo { font-family: var(--mono); font-weight: 600; color: var(--accent); }
 .logo::before { content: "> "; color: var(--accent-2); }
 .nav nav { display: flex; gap: 20px; font-family: var(--mono); font-size: 14px; }
-.nav nav a { color: var(--muted); transition: color .2s; }
-.nav nav a:hover { color: var(--accent); }
 .nav nav { align-items: center; }
 .theme-toggle {
   display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
@@ -92,7 +90,7 @@ img { max-width: 100%; height: auto; display: block; }
 .theme-toggle:hover { border-color: var(--accent); }
 .theme-toggle:empty { display: none; } /* filled in by JavaScript */
 .theme-toggle svg { width: 15px; height: 15px; }
-body, .nav, .card, .link-item, .featured, .social-btn, .chip { transition-property: background-color, border-color, color, transform, box-shadow; }
+body, .nav, .card, .featured, .social-btn, .chip { transition-property: background-color, border-color, color, transform, box-shadow; }
 
 main { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 
@@ -141,7 +139,6 @@ h1 {
 .live-badge.pop { animation: pop-up .7s cubic-bezier(.34, 1.4, .64, 1); }
 .social-btn.is-live { position: relative; border-color: var(--accent-2); }
 .social-btn.is-live::after { content: ""; position: absolute; top: -3px; right: -3px; border: 2px solid var(--bg); }
-.link-item.is-live div span { color: #ff5a5a; }
 
 .social-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .social-btn {
@@ -175,7 +172,6 @@ h1 {
 .section { padding: 56px 0 8px; }
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 22px; }
 h2 { font-family: var(--mono); font-size: 24px; margin: 0; }
-.hash { color: var(--accent-2); }
 
 .filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
@@ -237,7 +233,7 @@ h2 { font-family: var(--mono); font-size: 24px; margin: 0; }
   background: linear-gradient(135deg, var(--thumb-a), var(--thumb-b));
   display: grid; place-items: center;
 }
-.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } /* absolute, so 4:3 pictures are cropped to fit */
 .thumb .ph {
   font: 12px var(--mono); color: var(--muted);
   position: absolute; bottom: 10px; left: 12px;
@@ -332,19 +328,6 @@ h2 { font-family: var(--mono); font-size: 24px; margin: 0; }
 .setup-card dt { font: 12px var(--mono); color: var(--muted); padding-top: 2px; text-transform: uppercase; letter-spacing: .06em; }
 .setup-card dd { margin: 0; font-size: 15px; }
 
-/* links */
-.link-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
-.link-item {
-  display: flex; align-items: center; gap: 14px; padding: 16px 18px;
-  border: 1px solid var(--line); border-radius: var(--radius); background: var(--card);
-  transition: .2s;
-}
-.link-item:hover { border-color: var(--accent-2); box-shadow: var(--glow); transform: translateX(4px); }
-.link-item svg { width: 26px; height: 26px; flex: none; color: var(--accent); }
-.link-item strong { display: block; }
-.link-item span { font: 13px var(--mono); color: var(--muted); }
-.link-item .arrow { margin-left: auto; color: var(--muted); }
-
 /* footer */
 .footer { text-align: center; padding: 56px 16px 72px; color: var(--text); font-size: 14px; }
 .footer p { margin: 4px 0; }
@@ -416,9 +399,8 @@ h2 { font-family: "Dela Gothic One", var(--sans); font-weight: 400; font-size: 2
 h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow: none; }
 .featured h3 { font-family: "Dela Gothic One", var(--sans); font-weight: 400; letter-spacing: .01em; }
 /* manga panels: crisp border + hard ink shadow instead of soft glow */
-.card, .featured, .link-item, .ig-head, .ig-tile { box-shadow: 4px 4px 0 var(--ink); }
+.card, .featured, .ig-head, .ig-tile { box-shadow: 4px 4px 0 var(--ink); }
 .card:hover, .card:focus-visible { transform: translate(-2px, -3px); box-shadow: 7px 7px 0 var(--ink); }
-.link-item:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
 /* scroll-in reveal (only added by JS, so content never stays hidden without it) */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .5s ease, transform .6s cubic-bezier(.22, 1, .36, 1); }
 .reveal.in { opacity: 1; transform: none; }
@@ -481,7 +463,7 @@ h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow
 .pop .ch, .tab.pop:hover .ch, .theme-toggle.pop:hover .ch { animation: pop-in .55s cubic-bezier(.34, 1.56, .64, 1) calc(var(--i) * 45ms) both; }
 .pop .al-jp { animation: jp-in .5s ease .15s both; }
 @keyframes pop-in { from { opacity: 0; transform: translateY(10px) scale(.3) rotate(-20deg); } to { opacity: 1; transform: none; } }
-@keyframes jp-in { from { opacity: 0; letter-spacing: 1em; } to { opacity: .55; letter-spacing: .28em; } }
+@keyframes jp-in { from { opacity: 0; letter-spacing: 1em; } to { opacity: .8; letter-spacing: .28em; } }
 /* a shine sweeps across the pill when it slides */
 .tab-pill { overflow: hidden; }
 .tab-pill::after {
@@ -555,7 +537,6 @@ h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow
 @media (max-width: 900px) { .ig-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 560px) {
   .nav nav { gap: 14px; }
-  .nav nav a[href="#youtube"], .nav nav a[href="#instagram"] { display: none; }
 }
 @media (max-width: 760px) {
   .video-grid.shorts-mode { grid-template-columns: repeat(2, 1fr); gap: 12px; }
@@ -598,8 +579,8 @@ h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow
    MANGA PAGE: thick ink frames, square corners, slanted gaps.
    Kept at the end so it wins over the styles above.
    ================================================================ */
-:root { --frame: #e6e6e6; --frame-soft: #6a6a6a; --tone: #2c2c2c; --radius: 0px; --slant: 34px; }
-:root[data-theme="light"] { --frame: #111111; --frame-soft: #111111; --tone: #cfcfcf; }
+:root { --frame: #e6e6e6; --frame-soft: #6a6a6a; --tone: #2c2c2c; --tab-ink: #cfcfcf; --radius: 0px; --slant: 34px; }
+:root[data-theme="light"] { --frame: #111111; --frame-soft: #111111; --tab-ink: #5c5c5c; }
 
 .page-top {
   display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); grid-template-rows: 1fr 1fr;
@@ -613,7 +594,7 @@ h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow
 h1 { font-size: clamp(30px, 14cqi, 76px); } /* sized to the panel, so the name always fits on one line */
 .hero-top { display: flex; align-items: center; gap: 26px; margin-bottom: 22px; }
 .avatar { margin: 0; flex: none; border: 3px solid var(--frame); }
-.speedlines { left: calc(clamp(20px, 3vw, 34px) + 56px); top: calc(clamp(20px, 3vw, 34px) + 56px); width: 1500px; height: 1500px; margin: -750px 0 0 -750px;
+.speedlines { left: calc(clamp(20px, 3vw, 34px) + 56px); top: calc(clamp(20px, 3vw, 34px) + 56px); width: 1300px; height: 1300px; margin: -650px 0 0 -650px;
   -webkit-mask-image: radial-gradient(circle, transparent 74px, #000 110px, transparent 62%);
   mask-image: radial-gradient(circle, transparent 74px, #000 110px, transparent 62%); }
 .bio { margin: 0 0 24px; }
@@ -685,6 +666,24 @@ h2 .jp { color: inherit; }
 .load-more { box-shadow: none; }
 .player { border: 3px solid var(--frame); padding-top: 56px; } /* room for the close button above the video */
 
+/* small Japanese text: a plain font, because the heavy title font turns to mush at this size */
+.jp, .al-jp, h2 .jp, .gh-sub .jp, .setup-card h3 .jp {
+  font-family: "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", "Noto Sans CJK JP", "Dela Gothic One", sans-serif; font-weight: 700;
+}
+.al-jp { font-size: 9px; opacity: .8; }
+.tab[aria-selected="true"] .al-en { text-shadow: 1.5px 1.5px 0 var(--tab-ink); }
+.tag, .gh-badge, .gh-topics span { border-radius: 0; }
+.gh-lang { margin-right: -8px; } /* sits next to its language name */
+.video-tools { gap: 0; }
+.video-count:not(:empty) { margin-left: 14px; }
+.featured p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.feat-thumb:focus-visible { outline: none; }
+.feat-thumb:focus-visible .play { outline: 3px solid var(--frame); outline-offset: 4px; }
+
+/* pictures always start at the top edge, also when a neighbour's longer title makes the row taller */
+.card { display: flex; flex-direction: column; justify-content: flex-start; }
+.card .thumb { flex: none; width: 100%; }
+
 .intro .mp { animation: panel-in .7s cubic-bezier(.22, 1, .36, 1) .9s both; }
 .intro .mp-insta { animation-delay: 1.05s; }
 @keyframes panel-in { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: none; } }
@@ -695,7 +694,7 @@ h2 .jp { color: inherit; }
   .hero { grid-column: 1 / -1; grid-row: auto; padding: 18px; }
   .hero-top { gap: 20px; margin-bottom: 18px; }
   .avatar { width: 92px; height: 92px; }
-  .speedlines { left: 64px; top: 64px; }
+  .speedlines { left: 64px; top: 64px; width: 860px; height: 860px; margin: -430px 0 0 -430px; } /* smaller = much less work for a phone */
   .kicker { font-size: 14px; padding: 10px 15px; }
   /* side by side, with an upright slanted gap */
   .mp { min-height: 150px; }

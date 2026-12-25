@@ -28,6 +28,7 @@
     if (e.type === "load" && img.naturalWidth !== 120) return;
     const next = img.dataset.fallback;
     delete img.dataset.fallback;
+    img.removeAttribute("srcset");
     img.src = next;
   };
   document.addEventListener("error", useFallback, true);
@@ -78,8 +79,11 @@
       return `<div class="thumb"><img src="https://i.ytimg.com/vi_webp/${id}/hq720.webp" alt="" width="1280" height="720" fetchpriority="high"
         data-fallback="https://i.ytimg.com/vi/${id}/mqdefault.jpg"><span class="play">${PLAY}</span></div>`;
     }
-    const img = v.thumbnail || (v.youtubeId ? `https://i.ytimg.com/vi/${encodeURIComponent(v.youtubeId)}/mqdefault.jpg` : "");
-    return `<div class="thumb">${img ? `<img src="${esc(img)}" alt="" loading="lazy" width="320" height="180">` : `<span class="ph">no video yet</span>`}
+    // Two sizes: the browser takes the bigger one on sharp screens and big cards.
+    const yt = v.thumbnail || !v.youtubeId ? "" : `https://i.ytimg.com/vi_webp/${encodeURIComponent(v.youtubeId)}/`;
+    const img = v.thumbnail || (yt && yt + "mqdefault.webp");
+    const more = yt && ` srcset="${yt}mqdefault.webp 320w, ${yt}hqdefault.webp 480w" sizes="(max-width: 760px) 46vw, 350px" data-fallback="https://i.ytimg.com/vi/${encodeURIComponent(v.youtubeId)}/mqdefault.jpg"`;
+    return `<div class="thumb">${img ? `<img src="${esc(img)}"${more} alt="" loading="lazy" width="320" height="180">` : `<span class="ph">no video yet</span>`}
       <span class="play">${PLAY}</span></div>`;
   };
   // Shorts titles often end in "| sandwichjerry on #Twitch"; hide that tail on the cards.
@@ -225,14 +229,21 @@
     replay(pill, "shine");
     movePill();
   };
+  // If the address already names a tab (…/#instagram), keep it in step with the tab you're on.
+  const syncHash = () => {
+    if (TABS.includes(location.hash.slice(1))) history.replaceState(null, "", "#" + currentTab);
+  };
   tabsEl.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]");
-    if (b) selectTab(b.dataset.tab);
+    if (!b) return;
+    selectTab(b.dataset.tab);
+    syncHash();
   });
   tabsEl.addEventListener("keydown", (e) => {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
     const i = TABS.indexOf(currentTab) + (e.key === "ArrowRight" ? 1 : -1);
     selectTab(TABS[(i + TABS.length) % TABS.length], true);
+    syncHash();
   });
   // Nav links (#youtube / #instagram) pick the tab and scroll to it.
   const fromHash = () => {
@@ -263,7 +274,7 @@
   const IG = S.instagram || {};
   // Newest first, with pinned posts (pinned: true) ahead of everything.
   const posts = (IG.posts || []).slice().sort((a, b) => !!b.pinned - !!a.pinned || String(b.date).localeCompare(String(a.date)));
-  if (posts.length) { // first post as the picture of the small Instagram panel
+  if (posts.length && !$("mp-insta").querySelector("img")) { // first post as the panel picture (normally already in the HTML)
     const img = new Image();
     img.src = posts[0].image; img.alt = "";
     img.onerror = () => img.remove();
@@ -510,7 +521,7 @@
         { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${radius}px at ${x}px ${y}px)`] },
         { duration: 650, easing: "cubic-bezier(.65, 0, .35, 1)", pseudoElement: "::view-transition-new(root)" }
       );
-    });
+    }).catch(() => {}); // skipped (e.g. the phone was turned mid-way): the theme still changes
   });
   paintToggle();
 

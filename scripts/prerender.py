@@ -128,8 +128,11 @@ def main(site):
         if big and vid and not v.get("thumbnail"):  # same sharp picture app.js uses for the featured video
             return (f'<div class="thumb"><img src="https://i.ytimg.com/vi_webp/{vid}/hq720.webp" alt="" width="1280" height="720" fetchpriority="high" '
                     f'data-fallback="https://i.ytimg.com/vi/{vid}/mqdefault.jpg"><span class="play">{play}</span></div>')
-        img = v.get("thumbnail") or (f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg" if vid else "")
-        pic = f'<img src="{esc(img)}" alt="" loading="lazy" width="320" height="180">' if img else '<span class="ph">no video yet</span>'
+        yt = f"https://i.ytimg.com/vi_webp/{vid}/" if vid and not v.get("thumbnail") else ""
+        img = v.get("thumbnail") or (yt and yt + "mqdefault.webp")
+        more = (f' srcset="{yt}mqdefault.webp 320w, {yt}hqdefault.webp 480w" sizes="(max-width: 760px) 46vw, 350px" '
+                f'data-fallback="https://i.ytimg.com/vi/{vid}/mqdefault.jpg"') if yt else ""
+        pic = f'<img src="{esc(img)}"{more} alt="" loading="lazy" width="320" height="180">' if img else '<span class="ph">no video yet</span>'
         return f'<div class="thumb">{pic}<span class="play">{play}</span></div>'
 
     def watch_url(v):
@@ -153,6 +156,12 @@ def main(site):
             f'<section class="featured" id="featured"><a class="feat-thumb" href="{esc(watch_url(feat))}" target="_blank" rel="noopener" aria-label="{esc(feat.get("title"))}">{thumb(feat, True)}</a>'
             f'<div><span class="label">{label}</span><h3>{esc(feat.get("title"))}</h3>{desc}'
             f'<a class="btn" href="{esc(watch_url(feat))}" target="_blank" rel="noopener">Watch on YouTube</a></div></section>', 1)
+
+    # Picture of the small Instagram panel: the first post (pinned ones lead, then newest), same as app.js
+    posts = sorted((S.get("instagram") or {}).get("posts") or [], key=lambda p: (bool(p.get("pinned")), str(p.get("date"))), reverse=True)
+    panel = '<span class="mp-in" id="mp-insta">'
+    if posts and panel in page:
+        page = page.replace(panel, f'{panel}<img src="{esc(posts[0].get("image"))}" alt="" width="480" height="640">', 1)
 
     fill('<p id="footer-text">', esc(S.get("footer")))
     fill('<span id="year">', str(datetime.date.today().year))
