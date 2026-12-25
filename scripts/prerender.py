@@ -111,7 +111,7 @@ def main(site):
     if setup:
         page = page.replace('<section id="setup" class="section" hidden>', '<section id="setup" class="section">', 1)
         fill('<div class="setup-grid" id="setup-grid">', "".join(
-            f'<div class="setup-card"><h3>{esc(g.get("name"))}<span class="jp">{esc(g.get("jp"))}</span></h3><dl>'
+            f'<div class="setup-card"><h3>{esc(g.get("name"))}<span class="jp" lang="ja" aria-hidden="true">{esc(g.get("jp"))}</span></h3><dl>'
             + "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in g.get("items", []))
             + "</dl></div>" for g in setup))
 
@@ -123,8 +123,11 @@ def main(site):
     videos = sorted((v for v in pool if v.get("youtubeId") not in hidden), key=lambda v: str(v.get("date")), reverse=True)
     long_videos = [v for v in videos if not v.get("short")]
 
-    def thumb(v):
+    def thumb(v, big=False):
         vid = v.get("youtubeId")
+        if big and vid and not v.get("thumbnail"):  # same sharp picture app.js uses for the featured video
+            return (f'<div class="thumb"><img src="https://i.ytimg.com/vi_webp/{vid}/hq720.webp" alt="" width="1280" height="720" fetchpriority="high" '
+                    f'data-fallback="https://i.ytimg.com/vi/{vid}/mqdefault.jpg"><span class="play">{play}</span></div>')
         img = v.get("thumbnail") or (f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg" if vid else "")
         pic = f'<img src="{esc(img)}" alt="" loading="lazy" width="320" height="180">' if img else '<span class="ph">no video yet</span>'
         return f'<div class="thumb">{pic}<span class="play">{play}</span></div>'
@@ -146,7 +149,7 @@ def main(site):
         label = "★ featured" if setting != "latest" or feat.get("featured") else "★ latest upload"
         desc = f'<p>{esc(feat.get("description"))}</p>' if feat.get("description") else ""
         page = page.replace('<section class="featured" id="featured" hidden></section>',
-            f'<section class="featured" id="featured"><a class="feat-thumb" href="{esc(watch_url(feat))}" target="_blank" rel="noopener">{thumb(feat)}</a>'
+            f'<section class="featured" id="featured"><a class="feat-thumb" href="{esc(watch_url(feat))}" target="_blank" rel="noopener" aria-label="{esc(feat.get("title"))}">{thumb(feat, True)}</a>'
             f'<div><span class="label">{label}</span><h3>{esc(feat.get("title"))}</h3>{desc}'
             f'<a class="btn" href="{esc(watch_url(feat))}" target="_blank" rel="noopener">Watch on YouTube</a></div></section>', 1)
 

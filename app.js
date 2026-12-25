@@ -41,11 +41,12 @@
   $("year").textContent = new Date().getFullYear();
 
   const avatar = $("avatar");
-  if (S.avatar) avatar.innerHTML = `<img src="${esc(S.avatar)}" alt="" width="400" height="400" referrerpolicy="no-referrer">`;
+  if (avatar.firstElementChild) { /* already in the HTML (written at publish time) */ }
+  else if (S.avatar) avatar.innerHTML = `<img src="${esc(S.avatar)}" alt="" width="400" height="400" referrerpolicy="no-referrer">`;
   else avatar.textContent = (S.name || "?").replace(/[^a-z0-9]/gi, "").charAt(0).toUpperCase();
 
   const socials = S.socials || [];
-  $("social-row").innerHTML = socials.map((s) =>
+  if (!$("social-row").firstElementChild) $("social-row").innerHTML = socials.map((s) =>
     `<a class="social-btn" data-platform="${esc(s.platform)}" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}" title="${esc(s.label)}">${icon(s.platform)}</a>`
   ).join("");
 
@@ -60,12 +61,18 @@
     const t = new Date(d + "T00:00:00");
     return isNaN(t) ? esc(d) : t.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
   };
-  const thumb = (v) => {
+  const thumb = (v, big) => {
     if (v.short && v.youtubeId && !v.thumbnail) {
       // Shorts get YouTube's vertical thumbnail (falls back to the normal one if missing).
       const id = encodeURIComponent(v.youtubeId);
-      return `<div class="thumb thumb-short"><img src="https://i.ytimg.com/vi/${id}/oar2.jpg" alt="" loading="lazy" width="720" height="1280"
+      return `<div class="thumb thumb-short"><img src="https://i.ytimg.com/vi_webp/${id}/oar2.webp" alt="" loading="lazy" width="720" height="1280"
         data-fallback="https://i.ytimg.com/vi/${id}/hqdefault.jpg"><span class="play">${PLAY}</span></div>`;
+    }
+    if (big && v.youtubeId && !v.thumbnail) {
+      // The featured video is shown large, so it gets the sharp 1280px picture, loaded first.
+      const id = encodeURIComponent(v.youtubeId);
+      return `<div class="thumb"><img src="https://i.ytimg.com/vi_webp/${id}/hq720.webp" alt="" width="1280" height="720" fetchpriority="high"
+        data-fallback="https://i.ytimg.com/vi/${id}/mqdefault.jpg"><span class="play">${PLAY}</span></div>`;
     }
     const img = v.thumbnail || (v.youtubeId ? `https://i.ytimg.com/vi/${encodeURIComponent(v.youtubeId)}/mqdefault.jpg` : "");
     return `<div class="thumb">${img ? `<img src="${esc(img)}" alt="" loading="lazy" width="320" height="180">` : `<span class="ph">no video yet</span>`}
@@ -81,7 +88,7 @@
   if (feat) {
     const f = $("featured");
     f.hidden = false;
-    f.innerHTML = `<div role="button" tabindex="0" data-i="${videos.indexOf(feat)}" class="feat-thumb">${thumb(feat)}</div>
+    f.innerHTML = `<div role="button" tabindex="0" data-i="${videos.indexOf(feat)}" class="feat-thumb" aria-label="Play: ${esc(feat.title)}">${thumb(feat, true)}</div>
       <div><span class="label">${feat === pinned || feat.featured ? "★ featured" : "★ latest upload"}</span><h3>${esc(feat.title)}</h3>${feat.description ? `<p>${esc(feat.description)}</p>` : `<p>${fmtDate(feat.date)}${(feat.tags || []).length ? " · " + (feat.tags || []).map(nice).map(esc).join(" · ") : ""}</p>`}
       <button class="btn" data-i="${videos.indexOf(feat)}">${PLAY.replace('<svg', '<svg width="14" height="14"')} Watch now</button></div>`;
   }
@@ -170,7 +177,7 @@
   if (!hasGitHub) $("tab-github").remove();
   // Anime-style label: big title letters (each its own span so they can bounce) + small katakana under it.
   const animeLabel = (en, jp) =>
-    `<span class="al"><span class="al-en">${[...en].map((c, i) => `<span class="ch">${esc(c)}</span>`).join("")}</span><span class="al-jp">${esc(jp)}</span></span>`;
+    `<span class="al" aria-hidden="true"><span class="al-en">${[...en].map((c, i) => `<span class="ch">${esc(c)}</span>`).join("")}</span><span class="al-jp">${esc(jp)}</span></span>`;
   const replay = (el, cls) => {
     el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls);
     clearTimeout(el["_t" + cls]); el["_t" + cls] = setTimeout(() => el.classList.remove(cls), 1000);
@@ -228,7 +235,7 @@
     const h = location.hash.slice(1);
     if (TABS.includes(h)) {
       selectTab(h);
-      $("content").scrollIntoView({ behavior: "smooth" });
+      $("content").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     }
   };
   window.addEventListener("hashchange", fromHash);
@@ -326,8 +333,8 @@
   const setup = S.setup || [];
   if (setup.length) {
     $("setup").hidden = false;
-    $("setup-grid").innerHTML = setup.map((g) =>
-      `<div class="setup-card"><h3>${esc(g.name)}<span class="jp">${esc(g.jp || "")}</span></h3>
+    if (!$("setup-grid").firstElementChild) $("setup-grid").innerHTML = setup.map((g) =>
+      `<div class="setup-card"><h3>${esc(g.name)}<span class="jp" lang="ja" aria-hidden="true">${esc(g.jp || "")}</span></h3>
         <dl>${(g.items || []).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></div>`
     ).join("");
   }
@@ -355,8 +362,15 @@
       if (live && !wasLive) replay(badge, "pop");
       wasLive = live;
     };
-    const ask = async (what) => (await (await fetch(`https://decapi.me/twitch/${what}/${twitchUser}`, { cache: "no-store" })).text()).trim();
+    const ask = async (what) => {
+      const r = await fetch(`https://decapi.me/twitch/${what}/${twitchUser}`, { cache: "no-store" });
+      if (!r.ok) throw new Error("status " + r.status); // busy or down: that's not the same as "offline"
+      return (await r.text()).trim();
+    };
+    let lastCheck = 0;
     const checkLive = async () => {
+      if (Date.now() - lastCheck < 60000) return; // at most once a minute, even when switching tabs a lot
+      lastCheck = Date.now();
       try {
         const uptime = await ask("uptime");
         const live = /\b\d+\s+(second|minute|hour|day)s?\b/i.test(uptime) && !/offline/i.test(uptime);
@@ -424,7 +438,12 @@
   setTimeout(() => reveal(document), hasIntro ? 1500 : 0);
   if (hasIntro) setTimeout(() => root0.classList.remove("intro"), 2600);
   filters.addEventListener("click", () => reveal($("video-grid")));
-  // Tiles in a hidden tab can't be seen yet; reveal them when the tab opens.
+
+  // The speed lines turn forever; stop them while they're scrolled out of view to save battery.
+  if ("IntersectionObserver" in window) {
+    const hero = document.querySelector(".hero");
+    new IntersectionObserver(([en]) => hero.classList.toggle("away", !en.isIntersecting)).observe(hero);
+  }
 
   // ---- back to top (appears once you've scrolled past the top part) ----
   const toTop = $("to-top");
@@ -445,6 +464,7 @@
   const paintToggle = () => {
     const light = current() === "light";
     setLabel(toggle, light ? MOON + animeLabel("Dark", "ダーク") : SUN + animeLabel("Light", "ライト"));
+    document.querySelector('meta[name="theme-color"]').content = light ? "#f7f7f7" : "#0b0b0b"; // phone browser bar
     toggle.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
   };
   const applyTheme = (next) => {
@@ -482,6 +502,7 @@
   const open = (v) => {
     if (v.url && !v.youtubeId) { window.open(v.url, "_blank", "noopener"); return; }
     dlg.classList.remove("ig-mode");
+    dlg.classList.toggle("short-mode", !!v.short); // tall player for vertical videos
     $("player-link").hidden = true;
     $("player-title").textContent = v.title;
     $("player-frame").innerHTML = v.youtubeId
@@ -490,6 +511,7 @@
     dlg.showModal();
   };
   const openIg = (p) => {
+    dlg.classList.remove("short-mode");
     dlg.classList.add("ig-mode");
     $("player-title").textContent = p.caption || (p.type === "reel" ? "Reel" : "Photo") + " · " + fmtDate(p.date);
     const link = $("player-link");

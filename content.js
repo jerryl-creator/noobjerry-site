@@ -25,7 +25,7 @@ window.SITE = {
   name: "NoobJerry",
   tagline: "Wuthering Waves, sim racing and whatever I'm playing.",
   bio: "Boss fights and story cutscenes from Wuthering Waves (JP + ENG subs), sim racing in iRacing, Automobilista 2 and ACC, and other games I'm into. Pick a video below or come say hi on YouTube.",
-  avatar: "images/avatar.jpg",
+  avatar: "images/avatar.webp",
 
   socials: [
     { platform: "youtube", label: "YouTube", handle: "@noobjerry", url: "https://youtube.com/@noobjerry" },

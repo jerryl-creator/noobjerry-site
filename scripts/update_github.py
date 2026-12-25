@@ -81,7 +81,8 @@ def main():
             release_titles = {norm(x["name"] or x["tag_name"]) for x in releases}
             # Ignore the robot's own commits entirely: read plenty, keep your newest ones.
             # (Counting them would change github.js on every run and make the robot commit forever.)
-            human = [c for c in api(f"repos/{USER}/{name}/commits?per_page=100")
+            # author= asks GitHub for your commits only, so any number of robot commits can't crowd them out.
+            human = [c for c in api(f"repos/{USER}/{name}/commits?per_page=50&author={USER}")
                      if ((c.get("author") or {}).get("login") or c["commit"]["author"]["name"]) not in BOTS]
             # "Updated" = your latest real work (a commit or a release), not the robot's.
             dates = [c["commit"]["author"]["date"][:10] for c in human[:1]] + [x["published_at"][:10] for x in releases[:1]]

@@ -16,7 +16,7 @@ window.GITHUB_DATA = {
         "egui",
         "linux"
       ],
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "homepage": "",
       "release": {
         "tag": "v0.11.0",
@@ -57,6 +57,14 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-25T04:11:42",
+      "title": "Fix bugs found in a full audit; ask before closing with work running",
+      "sha": "e350db9",
+      "url": "https://github.com/jerryl-creator/disksight/commit/e350db9b51feb6249b427217d84355f5f6ead65f"
+    },
     {
       "kind": "commit",
       "repo": "disksight",
@@ -204,14 +212,6 @@ window.GITHUB_DATA = {
       "title": "Merge branch deps/vite8: Vite 8 and vite-plugin-svelte 7",
       "sha": "9d9d3d0",
       "url": "https://github.com/jerryl-creator/disksight/commit/9d9d3d00e9415baba89140fbe9ba001fc016bb7a"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-22T03:09:24",
-      "title": "app ui: Vite 8 and vite-plugin-svelte 7",
-      "sha": "52c2b7b",
-      "url": "https://github.com/jerryl-creator/disksight/commit/52c2b7bcfa4245f76284e07e2da752fb16dcaff7"
     },
     {
       "kind": "release",
