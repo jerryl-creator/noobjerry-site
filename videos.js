@@ -3,6 +3,16 @@
 // (entries there win). To hide one, add its ID to hideVideos in content.js.
 window.AUTO_VIDEOS = [
   {
+    "title": "Battlefield 6 100% CPU Usage? Try This Fix #shorts",
+    "date": "2026-12-25",
+    "tags": [
+      "gaming"
+    ],
+    "youtubeId": "ftDh7omRfo8",
+    "description": "Battlefield 6 maxing out your CPU? Try this user.cfg fix from the Steam forums.",
+    "short": true
+  },
+  {
     "title": "Wuthering Waves 4.0 (PC) - Opening Sequences",
     "date": "2026-12-22",
     "tags": [
