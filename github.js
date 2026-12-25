@@ -60,6 +60,14 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "noobjerry-site",
+      "date": "2026-12-25T05:00:39",
+      "title": "Allow pinned Instagram posts; pin the Dec 12 reel",
+      "sha": "95094f2",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/95094f24053b51afa940eba53faa0f04305d0a11"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
       "date": "2026-12-25T04:57:38",
       "title": "Add 8 new Instagram posts (Dec 1-24), keep the latest 12",
       "sha": "a1dccd7",
@@ -379,14 +387,6 @@ window.GITHUB_DATA = {
       "tag": "v2.0.2",
       "text": "A controller update for Nyanspect 2.0: a motion sensor test, plus two gamepad fixes.",
       "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T04:43:18",
-      "title": "Gamepad: X and Y were swapped for some Xbox pads on Linux",
-      "sha": "1d1272e",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/1d1272e5d2d22118b26f04abfcd41278ba7d79b4"
     }
   ]
 };
