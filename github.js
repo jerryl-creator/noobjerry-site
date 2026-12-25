@@ -5,6 +5,26 @@ window.GITHUB_DATA = {
   "url": "https://github.com/jerryl-creator",
   "projects": [
     {
+      "name": "nyanspect",
+      "url": "https://github.com/jerryl-creator/nyanspect",
+      "description": "Anime-styled hardware tester for keyboards (full layout + numpad), dead pixels and speakers. Rust + egui, Windows & Linux.",
+      "language": "Rust",
+      "stars": 1,
+      "topics": [
+        "anime",
+        "dead-pixel-test",
+        "desktop-app",
+        "egui"
+      ],
+      "updated": "2026-12-25",
+      "homepage": "",
+      "release": {
+        "tag": "v2.0.2",
+        "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "name": "noobjerry-site",
       "url": "https://github.com/jerryl-creator/noobjerry-site",
       "description": "NoobJerry - videos and links",
@@ -34,29 +54,41 @@ window.GITHUB_DATA = {
         "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0",
         "date": "2026-12-24"
       }
-    },
-    {
-      "name": "nyanspect",
-      "url": "https://github.com/jerryl-creator/nyanspect",
-      "description": "Anime-styled hardware tester for keyboards (full layout + numpad), dead pixels and speakers. Rust + egui, Windows & Linux.",
-      "language": "Rust",
-      "stars": 1,
-      "topics": [
-        "anime",
-        "dead-pixel-test",
-        "desktop-app",
-        "egui"
-      ],
-      "updated": "2026-11-28",
-      "homepage": "",
-      "release": {
-        "tag": "v2.0.2",
-        "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2",
-        "date": "2026-11-28"
-      }
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-12-25T06:41:24",
+      "title": "Version 2.1.0-beta.1",
+      "sha": "f9ae0d5",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/f9ae0d53349565946e948da9361207e63b129076"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-12-25T06:37:09",
+      "title": "Add drive health to the System page",
+      "sha": "b0ca43f",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/b0ca43f894647b7f77f674dd19fa023ee0d74b76"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-12-25T06:29:11",
+      "title": "Add the Focus layout: one slim tab bar, nothing moving",
+      "sha": "e4bdae3",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/e4bdae3fd2ef481de1b07179e133f709fe836115"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-12-25T06:19:13",
+      "title": "Fix app-made speaker crackle and other bugs; faster and smaller",
+      "sha": "b1e147c",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/b1e147c4433269b1e860d67a47a55a8ae562e926"
+    },
     {
       "kind": "release",
       "repo": "disksight",
@@ -270,125 +302,90 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T05:15:17",
-      "title": "New social preview image for the v2 interface",
-      "sha": "2e2d00f",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/2e2d00fef674db48bfd6580ba17436bbe831156d"
+      "date": "2026-11-29T04:36:26",
+      "title": "Battery test: more detail",
+      "sha": "ae619fc",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/ae619fcf315bf1253f3bf9ecf2ece084672926db"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T04:59:35",
-      "title": "README: ask ARM laptop owners to help test the ARM builds",
-      "sha": "809d853",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/809d85389eaf923ffcca07eb82be7f4274bc64c5"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-28T04:48:24",
-      "title": "Nyanspect v2.0.2",
-      "tag": "v2.0.2",
-      "text": "A controller update for Nyanspect 2.0: a motion sensor test, plus two gamepad fixes.",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2"
+      "date": "2026-11-29T04:21:16",
+      "title": "System: battery test with drain rate, live charts and sudden-drop warning",
+      "sha": "e325b69",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/e325b699dbbce779d67db63af9f6bd9521c29a28"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T04:43:18",
-      "title": "Gamepad: X and Y were swapped for some Xbox pads on Linux",
-      "sha": "1d1272e",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/1d1272e5d2d22118b26f04abfcd41278ba7d79b4"
+      "date": "2026-11-29T04:15:03",
+      "title": "Top bar: the mascot's bubble leaves room for the theme button",
+      "sha": "eca7068",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/eca7068748af86fa24668769ef310124d050937f"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T04:32:20",
-      "title": "Gamepad: 6-axis motion sensor test; vibration stops after one pulse",
-      "sha": "f1f5a3f",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/f1f5a3f300564219ee4c82d93c33f17272337e3a"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-28T04:12:30",
-      "title": "Nyanspect v2.0.1",
-      "tag": "v2.0.1",
-      "text": "A small update to Nyanspect 2.0 with fixes found on real Windows PCs.",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.1"
+      "date": "2026-11-29T04:06:15",
+      "title": "Smooth the edges of gradient pills, buttons and key caps",
+      "sha": "d1e299d",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/d1e299dcb17ae57577e29b19272523ef3fb8b613"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T03:52:37",
-      "title": "Layout fixes found at 150% scaling and in other languages",
-      "sha": "6bb02fe",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/6bb02fe88b55485b6f86a3b51cc8b172b9d89cc1"
+      "date": "2026-11-29T04:03:07",
+      "title": "Windows: no more empty box on the fullscreen touch test button",
+      "sha": "83d5921",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/83d5921a6d29c11ad07d4100efce59fc3dfa953e"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T03:52:37",
-      "title": "CI: update GitHub actions to their Node 24 versions",
-      "sha": "0941258",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/094125859efc7a1f75c1b309686b02cc0f8cc78f"
+      "date": "2026-11-29T03:09:39",
+      "title": "Mic: move to another microphone when the open one is unplugged",
+      "sha": "8c416d9",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/8c416d984dd385e3f3235ee7835aa9ada430c8ce"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T03:42:04",
-      "title": "Serial number on Home, centred copy button, no ¥ for \\ on Windows",
-      "sha": "c0e45a3",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/c0e45a3d595e24304218334ee63da8685b4bf5c7"
-    },
-    {
-      "kind": "release",
-      "repo": "nyanspect",
-      "date": "2026-11-28T03:22:50",
-      "title": "Nyanspect v2.0.0",
-      "tag": "v2.0.0",
-      "text": "Nyanspect now tests a computer from top to bottom: battery, keyboard, mouse, controller, screen, speakers, microphone and webcam. It ends with a report you can copy or save. It's handy before buying…",
-      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.0"
+      "date": "2026-11-29T03:07:35",
+      "title": "Audio: follow the output when headphones or speakers are switched",
+      "sha": "fcbf8d5",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/fcbf8d5801a94ccd0462eddc0ef1d91548fc9971"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T03:10:29",
-      "title": "Nyanspect 2.0.0: README, screenshots and version",
-      "sha": "41a7e17",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/41a7e175c2c6e6d34cd6a69c323c10efdb783008"
+      "date": "2026-11-29T03:03:16",
+      "title": "Report: 'Save as image' saves the whole report",
+      "sha": "44866de",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/44866defb632610c9eee7bfc46ec5e01c311e7f3"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T03:02:18",
-      "title": "Top bar: sun / moon button to switch between dark and light",
-      "sha": "8421a15",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/8421a154908a44e594e36e0c8eb18fb41072c4e8"
+      "date": "2026-11-29T02:59:09",
+      "title": "Bug fixes: mic results, unplugged controllers, fullscreen scrolling and more",
+      "sha": "05bba64",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/05bba64f3df6aa60c3aecf586fc0fc988e0ad3b4"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T02:56:34",
-      "title": "Light (paper) theme, and a fix for the report's empty System section",
-      "sha": "f0d0ef5",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/f0d0ef5ed31de07a681678d65a5912c4277c894e"
+      "date": "2026-11-28T10:48:30",
+      "title": "GitHub Pages site in docs/ with sitemap.xml and robots.txt",
+      "sha": "edb961b",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/edb961b618596e0f9b1a86324be91e0a3f88bef8"
     },
     {
       "kind": "commit",
       "repo": "nyanspect",
-      "date": "2026-11-28T02:41:03",
-      "title": "System page: list integrated and discrete GPUs",
-      "sha": "f6add1d",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/f6add1d0702bae868ae029eca9390c173b4e314d"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T02:33:31",
-      "title": "System page: more battery details",
-      "sha": "af0f9c3",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/af0f9c3aed44fbb5ad46e0da2c7069c5228fc3a8"
+      "date": "2026-11-28T09:34:42",
+      "title": "Display: new Refresh rate & motion test",
+      "sha": "c6939ed",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/c6939eddb4db683b0b9addbfd4db638c805c17a4"
     }
   ]
 };
