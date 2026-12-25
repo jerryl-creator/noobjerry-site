@@ -257,7 +257,8 @@
 
   // ---- Instagram grid ----
   const IG = S.instagram || {};
-  const posts = (IG.posts || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  // Newest first, with pinned posts (pinned: true) ahead of everything.
+  const posts = (IG.posts || []).slice().sort((a, b) => !!b.pinned - !!a.pinned || String(b.date).localeCompare(String(a.date)));
   const igUrl = (p) => `https://www.instagram.com/${p.type === "reel" ? "reel" : "p"}/${encodeURIComponent(p.code)}/`;
   $("ig-head").innerHTML = `${ICONS.instagram}<div><strong>${esc(IG.handle || "")}</strong>
       <span>Latest photos and reels</span></div>

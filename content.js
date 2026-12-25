@@ -42,6 +42,7 @@ window.SITE = {
       2. Save its picture into the images/instagram folder, named ABC123.jpg
          (screenshot or "save image"; portrait 3:4 looks best).
       3. Copy a line below, put it at the top, and change code / type / date.
+    To keep a post first, like a pinned post on Instagram, add  pinned: true  to its line.
     Keep it at 12: when you add one, delete the oldest line (and its picture).
   */
   instagram: {
@@ -53,7 +54,7 @@ window.SITE = {
       { code: "DhPJE4DIPJm", type: "post", date: "2026-12-21", image: "images/instagram/DhPJE4DIPJm.webp" },
       { code: "Dg85PcTgTIv", type: "reel", date: "2026-12-14", image: "images/instagram/Dg85PcTgTIv.webp" },
       { code: "Dg5YcJnAIWy", type: "reel", date: "2026-12-13", image: "images/instagram/Dg5YcJnAIWy.webp" },
-      { code: "Dg3s6XWgekc", type: "reel", date: "2026-12-12", image: "images/instagram/Dg3s6XWgekc.webp" },
+      { code: "Dg3s6XWgekc", type: "reel", date: "2026-12-12", image: "images/instagram/Dg3s6XWgekc.webp", pinned: true },
       { code: "Dg0I8rQAOdd", type: "reel", date: "2026-12-11", image: "images/instagram/Dg0I8rQAOdd.webp" },
       { code: "DgZn9ILAhe9", type: "reel", date: "2026-12-01", image: "images/instagram/DgZn9ILAhe9.webp" },
       { code: "DgRmcbvISr-", type: "post", date: "2026-11-27", image: "images/instagram/DgRmcbvISr-.jpg" },
