@@ -429,10 +429,12 @@
         setTimeout(() => { el.classList.remove("reveal", "in"); el.style.transitionDelay = ""; el.dataset.shown = "1"; }, 900);
       }), { rootMargin: "0px 0px -40px 0px" })
     : null;
-  const reveal = (scope) => {
+  const reveal = (scope, skipVisible) => {
     if (!io) return;
     scope.querySelectorAll(".card, .ig-tile, .link-item, .featured, .setup-card, .gh-project, .gh-entry").forEach((el, i) => {
       if (el.classList.contains("reveal") || el.dataset.shown) return;
+      // Without the opening animation, whatever is already on screen just stays there.
+      if (skipVisible && el.offsetParent && el.getBoundingClientRect().top < innerHeight) { el.dataset.shown = "1"; return; }
       el.classList.add("reveal");
       el.style.transitionDelay = (i % 4) * 60 + "ms";
       io.observe(el);
@@ -440,7 +442,7 @@
   };
   // Wait for the page intro to finish before cards start revealing on scroll.
   const hasIntro = root0.classList.contains("intro");
-  setTimeout(() => reveal(document), hasIntro ? 1500 : 0);
+  setTimeout(() => reveal(document, !hasIntro), hasIntro ? 1500 : 0);
   if (hasIntro) setTimeout(() => root0.classList.remove("intro"), 2600);
   filters.addEventListener("click", () => reveal($("video-grid")));
 

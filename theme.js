@@ -8,6 +8,13 @@
     else if (matchMedia("(prefers-color-scheme: light)").matches) root.dataset.theme = "light";
   } catch (e) {}
   if (root.dataset.theme === "light") document.querySelector('meta[name="theme-color"]').content = "#f7f7f7";
-  // Play the pop-in intro (skipped for people who turned off animations).
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) root.classList.add("intro");
+  // Play the opening animation once per visit (until the tab is closed), and never for
+  // people who turned off animations.
+  var seen = false;
+  try {
+    seen = sessionStorage.getItem("intro") === "seen";
+    sessionStorage.setItem("intro", "seen");
+  } catch (e) {}
+  if (seen) root.classList.add("intro-seen");
+  else if (!matchMedia("(prefers-reduced-motion: reduce)").matches) root.classList.add("intro");
 })();

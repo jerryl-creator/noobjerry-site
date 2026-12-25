@@ -406,6 +406,7 @@ h2 { font-family: var(--mono); font-size: 24px; margin: 0; }
   mask-image: radial-gradient(circle, transparent 70px, #000 90px, transparent 60%);
   opacity: .7; animation: fade-in 1.4s ease .3s both, burst 1.6s cubic-bezier(.22, 1, .36, 1) .3s both, lines-spin 120s linear infinite;
 }
+.intro-seen .speedlines { animation: lines-spin 120s linear infinite; } /* no burst after the first load */
 .hero.away .speedlines { animation-play-state: paused; }
 @keyframes lines-spin { to { transform: rotate(360deg); } }
 /* title font with an inked offset shadow */
