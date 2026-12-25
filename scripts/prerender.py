@@ -135,16 +135,17 @@ def main(site):
     def watch_url(v):
         return v.get("url") or f'https://www.youtube.com/watch?v={v.get("youtubeId")}'
 
-    fill('<div class="video-grid" id="video-grid">', "".join(
-        f'<a class="card" href="{esc(watch_url(v))}" target="_blank" rel="noopener">{thumb(v)}<div class="card-body"><h3>{esc(v.get("title"))}</h3>'
-        f'<div class="meta"><span>{fmt_date(v.get("date"))}</span>'
-        + "".join(f'<span class="tag">{esc(nice(t))}</span>' for t in v.get("tags") or [])
-        + "</div></div></a>" for v in long_videos[:12]))
-
     # Featured video
     setting = str(S.get("featured") or "latest").strip()
     feat = (next((v for v in videos if v.get("youtubeId") == setting), None) if setting != "latest" else None) \
         or next((v for v in videos if v.get("featured")), None) or (long_videos[0] if long_videos else None)
+    grid = [v for v in long_videos if v is not feat][:12]
+    fill('<div class="video-grid" id="video-grid">', "".join(
+        f'<a class="card" href="{esc(watch_url(v))}" target="_blank" rel="noopener">{thumb(v)}<div class="card-body"><h3>{esc(v.get("title"))}</h3>'
+        f'<div class="meta"><span>{fmt_date(v.get("date"))}</span>'
+        + "".join(f'<span class="tag">{esc(nice(t))}</span>' for t in v.get("tags") or [])
+        + "</div></div></a>" for v in grid))
+
     if feat and '<section class="featured" id="featured" hidden></section>' in page:
         label = "★ featured" if setting != "latest" or feat.get("featured") else "★ latest upload"
         desc = f'<p>{esc(feat.get("description"))}</p>' if feat.get("description") else ""
@@ -158,7 +159,7 @@ def main(site):
     fill('<span id="footer-name">', esc(name))
 
     page_path.write_text(page, encoding="utf-8")
-    print(f"Pre-rendered: name, bio, {len(socials)} social buttons, {len(setup)} setup cards, {min(12, len(long_videos))} videos"
+    print(f"Pre-rendered: name, bio, {len(socials)} social buttons, {len(setup)} setup cards, {len(grid)} videos"
           + (", featured video" if feat else ""))
 
 

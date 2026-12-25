@@ -15,6 +15,7 @@ import sys
 import urllib.request
 
 USER = "jerryl-creator"
+WEBSITE_REPO = "noobjerry-site"  # listed under Projects, but its small edits stay out of the changelog
 HIDE_REPOS = set()            # repo names to leave out, e.g. {"old-test"}
 MAX_COMMITS_PER_REPO = 15
 MAX_CHANGELOG = 40            # entries kept in the changelog
@@ -87,7 +88,7 @@ def main():
             # "Updated" = your latest real work (a commit or a release), not the robot's.
             dates = [c["commit"]["author"]["date"][:10] for c in human[:1]] + [x["published_at"][:10] for x in releases[:1]]
             projects[-1]["updated"] = max(dates) if dates else r["created_at"][:10]
-            for c in human[:MAX_COMMITS_PER_REPO]:
+            for c in [] if name == WEBSITE_REPO else human[:MAX_COMMITS_PER_REPO]:
                 first_line = c["commit"]["message"].splitlines()[0]
                 if norm(first_line) in release_titles:
                     continue

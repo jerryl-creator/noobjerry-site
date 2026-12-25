@@ -133,8 +133,8 @@
     currentList = videos.map((v, i) => [v, i]).filter(([v]) => {
       if (active === "shorts") return v.short && matches(v, words);
       if (active !== "all") return !v.short && (v.tags || []).includes(active) && matches(v, words);
-      // "All": normal videos only, but a search looks through Shorts too.
-      return (words.length || !v.short) && matches(v, words);
+      // "All": normal videos, minus the featured one shown right above. A search looks through everything.
+      return words.length ? matches(v, words) : !v.short && v !== feat;
     });
     const visible = words.length ? currentList : currentList.slice(0, shown);
     const grid = $("video-grid");

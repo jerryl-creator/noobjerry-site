@@ -59,35 +59,11 @@ window.GITHUB_DATA = {
   "changelog": [
     {
       "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-12-25T05:00:39",
-      "title": "Allow pinned Instagram posts; pin the Dec 12 reel",
-      "sha": "95094f2",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/95094f24053b51afa940eba53faa0f04305d0a11"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-12-25T04:57:38",
-      "title": "Add 8 new Instagram posts (Dec 1-24), keep the latest 12",
-      "sha": "a1dccd7",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/a1dccd7369913dfd19fd1949ed894cd602b67969"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-12-25T04:52:45",
-      "title": "Fall back properly when YouTube has no big thumbnail",
-      "sha": "4a775a2",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/4a775a26ab210c2bdb6e08e2c2e74b2eb4bcb178"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-12-25T04:51:30",
-      "title": "Bug fixes and speed: top bar background, tall Shorts player, sharper featured image",
-      "sha": "7f30fe6",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/7f30fe65331a759ae48645075471017e95eebffd"
+      "repo": "disksight",
+      "date": "2026-12-25T05:00:28",
+      "title": "Release 0.12.0",
+      "sha": "de9171e",
+      "url": "https://github.com/jerryl-creator/disksight/commit/de9171e86c58db1488401cc2c21b29faf04fcfe0"
     },
     {
       "kind": "commit",
@@ -238,14 +214,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/disksight/commit/cd77f9032ee7df718830ab724e3b70680404c39a"
     },
     {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-22T03:09:48",
-      "title": "Merge branch deps/vite8: Vite 8 and vite-plugin-svelte 7",
-      "sha": "9d9d3d0",
-      "url": "https://github.com/jerryl-creator/disksight/commit/9d9d3d00e9415baba89140fbe9ba001fc016bb7a"
-    },
-    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-18T07:04:35",
@@ -301,70 +269,6 @@ window.GITHUB_DATA = {
     },
     {
       "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-29T05:44:47",
-      "title": "Show changelog dates in the visitor's time zone",
-      "sha": "17c2566",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/17c25662004000ebee533e182e9519656981d1d9"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-29T05:29:26",
-      "title": "Add back-to-top button; remove the duplicate links section",
-      "sha": "34c1ff6",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/34c1ff62854c21caca38b9b988769a3d11f6b410"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-29T05:27:06",
-      "title": "Keep the Instagram grid at the latest 12 posts",
-      "sha": "01c8a7e",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/01c8a7e59575ebe0b270a380b6579d1e5e5969fe"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-29T05:24:08",
-      "title": "Add two new Instagram posts (Nov 27)",
-      "sha": "9f8052c",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/9f8052cf2ffb22a085c5622120aa1a8293f4ec11"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-29T05:11:27",
-      "title": "Stop the auto-updater committing every run and shrinking the changelog",
-      "sha": "e29ca40",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/e29ca408bbdf79ba6c759d8ed7d085d27fc1c21e"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-28T06:51:14",
-      "title": "Modern web fixes: self-hosted fonts, CSP, system theme, image sizes, pre-rendered HTML",
-      "sha": "5b07018",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/5b0701872f2b38ab2bba5b0c98273e9df9ccc6b7"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-28T05:40:14",
-      "title": "GitHub tab: list this website's repo after real projects",
-      "sha": "1acb2e5",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/1acb2e592c20cb6a5d490c22f6ba1dbc4f07439e"
-    },
-    {
-      "kind": "commit",
-      "repo": "noobjerry-site",
-      "date": "2026-11-28T05:39:16",
-      "title": "Add GitHub tab with projects and changelog",
-      "sha": "25a8fa0",
-      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/25a8fa0c5af714729a0e1c0e436ab14c5a2aea37"
-    },
-    {
-      "kind": "commit",
       "repo": "nyanspect",
       "date": "2026-11-28T05:15:17",
       "title": "New social preview image for the v2 interface",
@@ -387,6 +291,104 @@ window.GITHUB_DATA = {
       "tag": "v2.0.2",
       "text": "A controller update for Nyanspect 2.0: a motion sensor test, plus two gamepad fixes.",
       "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T04:43:18",
+      "title": "Gamepad: X and Y were swapped for some Xbox pads on Linux",
+      "sha": "1d1272e",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/1d1272e5d2d22118b26f04abfcd41278ba7d79b4"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T04:32:20",
+      "title": "Gamepad: 6-axis motion sensor test; vibration stops after one pulse",
+      "sha": "f1f5a3f",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/f1f5a3f300564219ee4c82d93c33f17272337e3a"
+    },
+    {
+      "kind": "release",
+      "repo": "nyanspect",
+      "date": "2026-11-28T04:12:30",
+      "title": "Nyanspect v2.0.1",
+      "tag": "v2.0.1",
+      "text": "A small update to Nyanspect 2.0 with fixes found on real Windows PCs.",
+      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.1"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T03:52:37",
+      "title": "Layout fixes found at 150% scaling and in other languages",
+      "sha": "6bb02fe",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/6bb02fe88b55485b6f86a3b51cc8b172b9d89cc1"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T03:52:37",
+      "title": "CI: update GitHub actions to their Node 24 versions",
+      "sha": "0941258",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/094125859efc7a1f75c1b309686b02cc0f8cc78f"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T03:42:04",
+      "title": "Serial number on Home, centred copy button, no ¥ for \\ on Windows",
+      "sha": "c0e45a3",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/c0e45a3d595e24304218334ee63da8685b4bf5c7"
+    },
+    {
+      "kind": "release",
+      "repo": "nyanspect",
+      "date": "2026-11-28T03:22:50",
+      "title": "Nyanspect v2.0.0",
+      "tag": "v2.0.0",
+      "text": "Nyanspect now tests a computer from top to bottom: battery, keyboard, mouse, controller, screen, speakers, microphone and webcam. It ends with a report you can copy or save. It's handy before buying…",
+      "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.0"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T03:10:29",
+      "title": "Nyanspect 2.0.0: README, screenshots and version",
+      "sha": "41a7e17",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/41a7e175c2c6e6d34cd6a69c323c10efdb783008"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T03:02:18",
+      "title": "Top bar: sun / moon button to switch between dark and light",
+      "sha": "8421a15",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/8421a154908a44e594e36e0c8eb18fb41072c4e8"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T02:56:34",
+      "title": "Light (paper) theme, and a fix for the report's empty System section",
+      "sha": "f0d0ef5",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/f0d0ef5ed31de07a681678d65a5912c4277c894e"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T02:41:03",
+      "title": "System page: list integrated and discrete GPUs",
+      "sha": "f6add1d",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/f6add1d0702bae868ae029eca9390c173b4e314d"
+    },
+    {
+      "kind": "commit",
+      "repo": "nyanspect",
+      "date": "2026-11-28T02:33:31",
+      "title": "System page: more battery details",
+      "sha": "af0f9c3",
+      "url": "https://github.com/jerryl-creator/nyanspect/commit/af0f9c3aed44fbb5ad46e0da2c7069c5228fc3a8"
     }
   ]
 };
