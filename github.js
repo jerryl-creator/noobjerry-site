@@ -58,6 +58,15 @@ window.GITHUB_DATA = {
   ],
   "changelog": [
     {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-25T05:14:28",
+      "title": "v0.12.0-rc.1",
+      "tag": "v0.12.0-rc.1",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.12.0-rc.1"
+    },
+    {
       "kind": "commit",
       "repo": "disksight",
       "date": "2026-12-25T05:00:28",
@@ -257,15 +266,6 @@ window.GITHUB_DATA = {
       "tag": "v0.7.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.7.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-11T08:54:45",
-      "title": "v0.6.0",
-      "tag": "v0.6.0",
-      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.6.0"
     },
     {
       "kind": "commit",
