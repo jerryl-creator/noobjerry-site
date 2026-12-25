@@ -5,6 +5,17 @@ window.GITHUB_DATA = {
   "url": "https://github.com/jerryl-creator",
   "projects": [
     {
+      "name": "noobjerry-site",
+      "url": "https://github.com/jerryl-creator/noobjerry-site",
+      "description": "NoobJerry - videos and links",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated": "2026-12-25",
+      "homepage": "",
+      "release": null
+    },
+    {
       "name": "disksight",
       "url": "https://github.com/jerryl-creator/disksight",
       "description": "Disk usage, health, partitions and recovery for Linux and Windows",
@@ -23,17 +34,6 @@ window.GITHUB_DATA = {
         "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0",
         "date": "2026-12-24"
       }
-    },
-    {
-      "name": "noobjerry-site",
-      "url": "https://github.com/jerryl-creator/noobjerry-site",
-      "description": "NoobJerry - videos and links",
-      "language": "JavaScript",
-      "stars": 0,
-      "topics": [],
-      "updated": "2026-11-29",
-      "homepage": "",
-      "release": null
     },
     {
       "name": "nyanspect",
@@ -57,6 +57,14 @@ window.GITHUB_DATA = {
     }
   ],
   "changelog": [
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
+      "date": "2026-12-25T04:51:30",
+      "title": "Bug fixes and speed: top bar background, tall Shorts player, sharper featured image",
+      "sha": "7f30fe6",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/7f30fe65331a759ae48645075471017e95eebffd"
+    },
     {
       "kind": "commit",
       "repo": "disksight",
@@ -380,14 +388,6 @@ window.GITHUB_DATA = {
       "tag": "v2.0.1",
       "text": "A small update to Nyanspect 2.0 with fixes found on real Windows PCs.",
       "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.1"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T03:52:37",
-      "title": "Layout fixes found at 150% scaling and in other languages",
-      "sha": "6bb02fe",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/6bb02fe88b55485b6f86a3b51cc8b172b9d89cc1"
     }
   ]
 };
