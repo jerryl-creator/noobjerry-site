@@ -60,6 +60,14 @@ window.GITHUB_DATA = {
     {
       "kind": "commit",
       "repo": "noobjerry-site",
+      "date": "2026-12-25T04:57:38",
+      "title": "Add 8 new Instagram posts (Dec 1-24), keep the latest 12",
+      "sha": "a1dccd7",
+      "url": "https://github.com/jerryl-creator/noobjerry-site/commit/a1dccd7369913dfd19fd1949ed894cd602b67969"
+    },
+    {
+      "kind": "commit",
+      "repo": "noobjerry-site",
       "date": "2026-12-25T04:52:45",
       "title": "Fall back properly when YouTube has no big thumbnail",
       "sha": "4a775a2",
@@ -379,14 +387,6 @@ window.GITHUB_DATA = {
       "title": "Gamepad: X and Y were swapped for some Xbox pads on Linux",
       "sha": "1d1272e",
       "url": "https://github.com/jerryl-creator/nyanspect/commit/1d1272e5d2d22118b26f04abfcd41278ba7d79b4"
-    },
-    {
-      "kind": "commit",
-      "repo": "nyanspect",
-      "date": "2026-11-28T04:32:20",
-      "title": "Gamepad: 6-axis motion sensor test; vibration stops after one pulse",
-      "sha": "f1f5a3f",
-      "url": "https://github.com/jerryl-creator/nyanspect/commit/f1f5a3f300564219ee4c82d93c33f17272337e3a"
     }
   ]
 };
