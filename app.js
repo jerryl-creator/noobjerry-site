@@ -19,15 +19,19 @@
   const icon = (p) => ICONS[p] || ICONS.link;
   const nice = (t) => String(t).replace(/\b\w/g, (c) => c.toUpperCase()); // "sim racing" -> "Sim Racing"
 
-  // If a Shorts thumbnail is missing, swap in the normal one (error events don't bubble, so listen in capture).
-  document.addEventListener("error", (e) => {
+  // If a big or Shorts thumbnail doesn't exist, swap in the normal one. For a missing picture YouTube
+  // sends a small grey 120px placeholder, which counts as "loaded", so check both events.
+  // (These events don't bubble, so listen in capture.)
+  const useFallback = (e) => {
     const img = e.target;
-    if (img && img.tagName === "IMG" && img.dataset.fallback) {
-      const next = img.dataset.fallback;
-      delete img.dataset.fallback;
-      img.src = next;
-    }
-  }, true);
+    if (!img || img.tagName !== "IMG" || !img.dataset.fallback) return;
+    if (e.type === "load" && img.naturalWidth !== 120) return;
+    const next = img.dataset.fallback;
+    delete img.dataset.fallback;
+    img.src = next;
+  };
+  document.addEventListener("error", useFallback, true);
+  document.addEventListener("load", useFallback, true);
 
   // ---- header / hero ----
   document.title = S.name || "My Channel";
