@@ -70,24 +70,31 @@
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="speedlines" aria-hidden="true"></div>
-      <div class="avatar" id="avatar"></div>
-      <p class="kicker">// welcome to my page, just look around</p>
-      <h1 id="name"></h1>
-      <a class="live-badge" id="live-badge" target="_blank" rel="noopener" hidden>
-        <span class="live-dot" aria-hidden="true"></span><strong>LIVE</strong><span>on Twitch</span><span class="live-meta" id="live-meta"></span><span class="live-time" id="live-time"></span>
-      </a>
-      <p class="tagline" id="tagline"></p>
-      <p class="bio" id="bio"></p>
-      <div class="social-row" id="social-row"></div>
-    </section>
+    <!-- The top of the page is laid out like a manga page: one big panel, two small ones, then the newest video. -->
+    <div class="page-top">
+      <section class="hero">
+        <div class="speedlines" aria-hidden="true"></div>
+        <div class="hero-top">
+          <div class="avatar" id="avatar"></div>
+          <p class="kicker">Welcome to my page, just look around!</p>
+        </div>
+        <h1 id="name"></h1>
+        <a class="live-badge" id="live-badge" target="_blank" rel="noopener" hidden>
+          <span class="live-dot" aria-hidden="true"></span><strong>LIVE</strong><span>on Twitch</span><span class="live-meta" id="live-meta"></span><span class="live-time" id="live-time"></span>
+        </a>
+        <p class="tagline" id="tagline"></p>
+        <p class="bio" id="bio"></p>
+        <div class="social-row" id="social-row"></div>
+      </section>
+      <a class="mp mp-videos" href="#youtube"><span class="mp-in"><strong>Videos</strong><span>Boss fights, story scenes and sim racing</span></span></a>
+      <a class="mp mp-insta" href="#instagram"><span class="mp-in" id="mp-insta"><strong>Instagram</strong><span>Photos and reels</span></span></a>
+    </div>
 
     <section class="featured" id="featured" hidden></section>
 
     <section id="content" class="section">
       <div class="section-head">
-        <h2><span class="hash">#</span>content<span class="jp" lang="ja" aria-hidden="true">コンテンツ</span></h2>
+        <h2>Content<span class="jp" lang="ja" aria-hidden="true">コンテンツ</span></h2>
         <div class="tabs" role="tablist" aria-label="Choose content" id="tabs">
           <span class="tab-pill" id="tab-pill" aria-hidden="true"></span>
           <button class="tab" role="tab" id="tab-youtube" aria-label="YouTube" data-tab="youtube" aria-controls="panel-youtube" aria-selected="true"></button>
@@ -130,7 +137,7 @@
 
     <section id="setup" class="section" hidden>
       <div class="section-head">
-        <h2><span class="hash">#</span>my_setup<span class="jp" lang="ja" aria-hidden="true">セットアップ</span></h2>
+        <h2>My setup<span class="jp" lang="ja" aria-hidden="true">セットアップ</span></h2>
       </div>
       <div class="setup-grid" id="setup-grid"></div>
     </section>

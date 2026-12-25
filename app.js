@@ -243,6 +243,10 @@
     }
   };
   window.addEventListener("hashchange", fromHash);
+  // The two small panels at the top. A second click on the same one doesn't change the address, so handle it here.
+  document.querySelectorAll(".mp").forEach((a) => a.addEventListener("click", () => {
+    if (a.hash === location.hash) fromHash();
+  }));
   window.addEventListener("resize", movePill);
   if (document.fonts) document.fonts.ready.then(movePill);
   // The Japanese letters of the font load a bit later and make the tabs wider;
@@ -259,6 +263,12 @@
   const IG = S.instagram || {};
   // Newest first, with pinned posts (pinned: true) ahead of everything.
   const posts = (IG.posts || []).slice().sort((a, b) => !!b.pinned - !!a.pinned || String(b.date).localeCompare(String(a.date)));
+  if (posts.length) { // first post as the picture of the small Instagram panel
+    const img = new Image();
+    img.src = posts[0].image; img.alt = "";
+    img.onerror = () => img.remove();
+    $("mp-insta").prepend(img);
+  }
   const igUrl = (p) => `https://www.instagram.com/${p.type === "reel" ? "reel" : "p"}/${encodeURIComponent(p.code)}/`;
   $("ig-head").innerHTML = `${ICONS.instagram}<div><strong>${esc(IG.handle || "")}</strong>
       <span>Latest photos and reels</span></div>
