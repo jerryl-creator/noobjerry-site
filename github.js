@@ -16,6 +16,26 @@ window.GITHUB_DATA = {
       "release": null
     },
     {
+      "name": "disksight",
+      "url": "https://github.com/jerryl-creator/disksight",
+      "description": "Disk usage, health, partitions and recovery for Linux and Windows",
+      "language": "Rust",
+      "stars": 0,
+      "topics": [
+        "data-recovery",
+        "disk-usage",
+        "egui",
+        "linux"
+      ],
+      "updated": "2026-12-26",
+      "homepage": "",
+      "release": {
+        "tag": "v0.11.0",
+        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0",
+        "date": "2026-12-24"
+      }
+    },
+    {
       "name": "nyanspect",
       "url": "https://github.com/jerryl-creator/nyanspect",
       "description": "Anime-styled hardware tester for keyboards (full layout + numpad), dead pixels and speakers. Rust + egui, Windows & Linux.",
@@ -34,29 +54,51 @@ window.GITHUB_DATA = {
         "url": "https://github.com/jerryl-creator/nyanspect/releases/tag/v2.0.2",
         "date": "2026-11-28"
       }
-    },
-    {
-      "name": "disksight",
-      "url": "https://github.com/jerryl-creator/disksight",
-      "description": "Disk usage, health, partitions and recovery for Linux and Windows",
-      "language": "Rust",
-      "stars": 0,
-      "topics": [
-        "data-recovery",
-        "disk-usage",
-        "egui",
-        "linux"
-      ],
-      "updated": "2026-12-25",
-      "homepage": "",
-      "release": {
-        "tag": "v0.11.0",
-        "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.11.0",
-        "date": "2026-12-24"
-      }
     }
   ],
   "changelog": [
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-26T07:03:27",
+      "title": "v0.12.0-rc.3",
+      "tag": "v0.12.0-rc.3",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.12.0-rc.3"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-26T06:30:00",
+      "title": "Fix a stuck scan, late plans and lost report results for 0.12.0",
+      "sha": "cc44113",
+      "url": "https://github.com/jerryl-creator/disksight/commit/cc44113f0dd17f99572b7e60e7f10ab8d4431d5c"
+    },
+    {
+      "kind": "release",
+      "repo": "disksight",
+      "date": "2026-12-26T04:22:58",
+      "title": "v0.12.0-rc.2",
+      "tag": "v0.12.0-rc.2",
+      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
+      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.12.0-rc.2"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-26T04:11:21",
+      "title": "Put the second audit's fixes in the 0.12.0 notes",
+      "sha": "fe8ad54",
+      "url": "https://github.com/jerryl-creator/disksight/commit/fe8ad540519f45c3ff850be0a62cc6491a3564b3"
+    },
+    {
+      "kind": "commit",
+      "repo": "disksight",
+      "date": "2026-12-26T04:06:47",
+      "title": "Fix bugs found in the second audit",
+      "sha": "901f835",
+      "url": "https://github.com/jerryl-creator/disksight/commit/901f835140536446a9881bfcf7551f9cd9a3526b"
+    },
     {
       "kind": "commit",
       "repo": "nyanspect",
@@ -231,30 +273,6 @@ window.GITHUB_DATA = {
       "url": "https://github.com/jerryl-creator/disksight/commit/ef7c57ee22a0d597fca160e386a97633f98c190b"
     },
     {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-22T06:01:23",
-      "title": "core: elevate tests' import is for the Linux-only test",
-      "sha": "b82318a",
-      "url": "https://github.com/jerryl-creator/disksight/commit/b82318af486c1fc015574458edf1824d79fdf115"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-22T05:52:02",
-      "title": "app: fix the daily health check and AppImage restart as admin",
-      "sha": "83bfb95",
-      "url": "https://github.com/jerryl-creator/disksight/commit/83bfb959069ac41fa9d66ab107cc0af78b4803cf"
-    },
-    {
-      "kind": "commit",
-      "repo": "disksight",
-      "date": "2026-12-22T05:43:28",
-      "title": "docs: short README, details moved to docs/GUIDE.md",
-      "sha": "cd77f90",
-      "url": "https://github.com/jerryl-creator/disksight/commit/cd77f9032ee7df718830ab724e3b70680404c39a"
-    },
-    {
       "kind": "release",
       "repo": "disksight",
       "date": "2026-12-18T07:04:35",
@@ -280,24 +298,6 @@ window.GITHUB_DATA = {
       "tag": "v0.9.0",
       "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
       "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.9.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-17T05:07:05",
-      "title": "v0.8.0",
-      "tag": "v0.8.0",
-      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.8.0"
-    },
-    {
-      "kind": "release",
-      "repo": "disksight",
-      "date": "2026-12-16T04:52:40",
-      "title": "v0.7.0",
-      "tag": "v0.7.0",
-      "text": "Check a download: compare it with SHA256SUMS.txt, or verify that it was built here from this tag:",
-      "url": "https://github.com/jerryl-creator/disksight/releases/tag/v0.7.0"
     },
     {
       "kind": "commit",
