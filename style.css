@@ -387,11 +387,8 @@ h2 { font-family: var(--mono); font-size: 24px; margin: 0; }
   background: repeating-conic-gradient(from 0deg, var(--line) 0deg .6deg, transparent .6deg 6deg);
   -webkit-mask-image: radial-gradient(circle, transparent 70px, #000 90px, transparent 60%);
   mask-image: radial-gradient(circle, transparent 70px, #000 90px, transparent 60%);
-  opacity: .7; animation: fade-in 1.4s ease .3s both, burst 1.6s cubic-bezier(.22, 1, .36, 1) .3s both, lines-spin 120s linear infinite;
+  opacity: .7;
 }
-.intro-seen .speedlines { animation: lines-spin 120s linear infinite; } /* no burst after the first load */
-.hero.away .speedlines { animation-play-state: paused; }
-@keyframes lines-spin { to { transform: rotate(360deg); } }
 /* title font with an inked offset shadow */
 h1 { font-family: "Dela Gothic One", var(--sans); font-weight: 400; letter-spacing: .01em; text-shadow: 4px 4px 0 var(--ink); }
 h2 { font-family: "Dela Gothic One", var(--sans); font-weight: 400; font-size: 26px; text-shadow: 2px 2px 0 var(--ink);
@@ -401,9 +398,6 @@ h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow
 /* manga panels: crisp border + hard ink shadow instead of soft glow */
 .card, .featured, .ig-head, .ig-tile { box-shadow: 4px 4px 0 var(--ink); }
 .card:hover, .card:focus-visible { transform: translate(-2px, -3px); box-shadow: 7px 7px 0 var(--ink); }
-/* scroll-in reveal (only added by JS, so content never stays hidden without it) */
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity .5s ease, transform .6s cubic-bezier(.22, 1, .36, 1); }
-.reveal.in { opacity: 1; transform: none; }
 
 /* ===== page intro (manga "slash" wipe) + tab switch (cards dealt in) ===== */
 /* A slanted edge sweeps left to right and reveals each piece, like a manga panel being cut in. */
@@ -456,22 +450,6 @@ h2 .jp { font-size: 11px; letter-spacing: .3em; color: var(--muted); text-shadow
 .ch { display: inline-block; transform-origin: 50% 100%; }
 .tab[aria-selected="true"] .al-en { text-shadow: 2px 2px 0 var(--accent-3); }
 .theme-toggle .al-en { text-shadow: 1.5px 1.5px 0 var(--line); }
-/* hover: letters hop one after another */
-.tab:hover .ch, .theme-toggle:hover .ch { animation: hop .45s ease calc(var(--i) * 40ms); }
-@keyframes hop { 0%, 100% { transform: none; } 40% { transform: translateY(-5px) rotate(-8deg); } 70% { transform: translateY(1px) scaleY(.9); } }
-/* switch: letters pop in, katakana slides in */
-.pop .ch, .tab.pop:hover .ch, .theme-toggle.pop:hover .ch { animation: pop-in .55s cubic-bezier(.34, 1.56, .64, 1) calc(var(--i) * 45ms) both; }
-.pop .al-jp { animation: jp-in .5s ease .15s both; }
-@keyframes pop-in { from { opacity: 0; transform: translateY(10px) scale(.3) rotate(-20deg); } to { opacity: 1; transform: none; } }
-@keyframes jp-in { from { opacity: 0; letter-spacing: 1em; } to { opacity: .8; letter-spacing: .28em; } }
-/* a shine sweeps across the pill when it slides */
-.tab-pill { overflow: hidden; }
-.tab-pill::after {
-  content: ""; position: absolute; inset: 0; transform: translateX(-120%) skewX(-20deg);
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .0) 30%, rgba(160, 160, 160, .55) 50%, transparent 70%);
-}
-.tab-pill.shine::after { animation: shine .7s ease .2s; }
-@keyframes shine { to { transform: translateX(120%) skewX(-20deg); } }
 .theme-toggle { padding: 6px 14px; }
 
 /* instagram */
@@ -684,6 +662,27 @@ h2 .jp { color: inherit; }
 .card { display: flex; flex-direction: column; justify-content: flex-start; }
 .card .thumb { flex: none; width: 100%; }
 
+.intro .speedlines { animation: fade-in 1.4s ease .3s both, burst 1.6s cubic-bezier(.22, 1, .36, 1) .3s both; }
+/* tab switch: same dealt cards, but quick */
+.popping .chip, .popping .card, .popping .ig-head, .popping .ig-tile, .popping .gh-project, .popping .gh-entry {
+  animation: deal-in .38s cubic-bezier(.22, 1, .36, 1) calc(var(--k, 0) * 25ms) both;
+}
+
+/* search by keyboard: "Enter" appears in the box, and the video it would play gets the frame */
+.search.can-enter:focus-within kbd { display: block; border-radius: 0; }
+.search:focus-within + .video-count { color: var(--text); }
+.video-tools:focus-within ~ .video-grid.top-hit .card:first-child { border-color: var(--frame); box-shadow: 0 0 0 3px var(--frame); }
+.card:focus-visible { border-color: var(--frame); box-shadow: 0 0 0 3px var(--frame); }
+.card { scroll-margin: 90px 0 24px; }
+
+/* player: quick fade in and out */
+@keyframes player-in { from { opacity: 0; transform: scale(.97); } }
+@keyframes backdrop-in { from { opacity: 0; } }
+.player[open] { animation: player-in .2s cubic-bezier(.22, 1, .36, 1); }
+.player::backdrop { animation: backdrop-in .2s ease; transition: opacity .2s ease; }
+.player.closing { opacity: 0; transition: opacity .14s ease; }
+.player.closing::backdrop { opacity: 0; }
+
 .intro .mp { animation: panel-in .7s cubic-bezier(.22, 1, .36, 1) .9s both; }
 .intro .mp-insta { animation-delay: 1.05s; }
 @keyframes panel-in { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: none; } }
@@ -713,3 +712,24 @@ h2 .jp { color: inherit; }
   .featured .feat-thumb .thumb { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 26px), 0 calc(100% - 4px)); }
   .featured > div:last-child { padding: 12px 16px 18px; }
 }
+
+/* Phones: the player is a panel that slides up from the bottom; flick it down to close. */
+@keyframes sheet-in { from { transform: translateY(100%); } }
+@media (max-width: 760px) {
+  .player, .player.ig-mode, .player.short-mode {
+    width: 100%; max-width: 100%; margin: auto 0 0; border-width: 3px 0 0;
+    padding-bottom: env(safe-area-inset-bottom, 0px); overflow: hidden;
+    touch-action: none; user-select: none; -webkit-user-select: none;
+    transition: transform .26s cubic-bezier(.32, .72, 0, 1);
+  }
+  .player[open] { animation: sheet-in .38s cubic-bezier(.32, .72, 0, 1); }
+  .player.closing { opacity: 1; transition: transform .26s cubic-bezier(.32, .72, 0, 1); }
+  .player.dragging { transition: none; }
+  .player::before { /* the handle */
+    content: ""; position: absolute; top: 12px; left: 50%; width: 48px; height: 5px; margin-left: -24px; background: var(--muted);
+  }
+  .player .close { width: 40px; height: 40px; top: 8px; }
+  .player.short-mode .player-frame { width: min(100%, calc(68vh * 9 / 16)); margin: 0 auto; }
+  .player.ig-mode .player-frame { height: min(70vh, 720px); }
+}
+@media (prefers-reduced-motion: reduce) { .player::backdrop { animation: none; transition: none; } }

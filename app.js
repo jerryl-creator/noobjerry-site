@@ -154,7 +154,6 @@
     const grid = $("video-grid");
     grid.insertAdjacentHTML("beforeend", currentList.slice(from, shown).map(cardHTML).join(""));
     const firstNew = grid.querySelectorAll(".card")[from];
-    if (typeof reveal === "function") reveal(grid); // new cards slide in
     if (firstNew) firstNew.focus({ preventScroll: true });
     paintMore([]);
   });
@@ -171,10 +170,49 @@
     if (e.key === "/" && !/input|textarea/i.test(document.activeElement.tagName) && !$("player").open) {
       e.preventDefault();
       if (typeof selectTab === "function") selectTab("youtube");
-      search.focus();
+      search.focus({ preventScroll: true });
+      $("content").scrollIntoView({ behavior: "instant" }); // so the results are in view while you type
     }
   });
-  search.addEventListener("keydown", (e) => { if (e.key === "Escape") { search.value = ""; query = ""; renderGrid(); search.blur(); } });
+  // Keyboard: Enter plays the top result, arrow down goes into the results, arrows move between
+  // them, arrow up from the first row goes back to the search box. Esc clears.
+  const videoGrid = $("video-grid");
+  const hasKeyboard = matchMedia("(hover: hover)");
+  const key = search.parentElement.querySelector("kbd");
+  const paintKey = () => {
+    const on = !!query.trim() && currentList.length > 0 && hasKeyboard.matches;
+    key.textContent = on ? "Enter" : "/";
+    search.parentElement.classList.toggle("can-enter", on);
+    videoGrid.classList.toggle("top-hit", on);
+  };
+  const clearSearch = () => { search.value = ""; query = ""; shown = pageSize(); renderGrid(); paintKey(); };
+  search.addEventListener("input", paintKey);
+  search.addEventListener("keydown", (e) => {
+    if (e.isComposing) return;
+    const first = videoGrid.querySelector(".card");
+    if (e.key === "Escape") { e.preventDefault(); clearSearch(); search.blur(); }
+    else if (e.key === "ArrowDown" && first) { e.preventDefault(); first.focus(); }
+    else if (e.key === "Enter") {
+      e.preventDefault(); // or the same key press also hits the player's close button
+      if (!hasKeyboard.matches) search.blur(); // phones: just put the on-screen keyboard away
+      else if (query.trim() && first) first.click();
+    }
+  });
+  videoGrid.addEventListener("keydown", (e) => {
+    const card = e.target.closest(".card");
+    if (!card || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "Escape" && query) { e.preventDefault(); clearSearch(); search.focus(); return; }
+    const cards = [...videoGrid.querySelectorAll(".card")];
+    const cols = cards.filter((c) => c.offsetTop === cards[0].offsetTop).length;
+    const step = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: cols, ArrowUp: -cols }[e.key];
+    if (!step) return;
+    e.preventDefault();
+    const to = cards.indexOf(card) + step;
+    if (to < 0) { if (e.key === "ArrowUp") search.focus(); return; }
+    // From the row above a half-filled last row, arrow down lands on the last video.
+    const next = cards[to] || (e.key === "ArrowDown" && card.offsetTop < cards[cards.length - 1].offsetTop ? cards[cards.length - 1] : null);
+    if (next) { next.focus({ preventScroll: true }); next.scrollIntoView({ block: "nearest" }); }
+  });
   renderFilters(); renderGrid();
 
   // ---- tabs: YouTube / Instagram, with a sliding pill ----
@@ -208,11 +246,10 @@
   const popPanel = (panel) => {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     panel.querySelectorAll(".chip, .card, .ig-head, .ig-tile, .gh-project, .gh-entry").forEach((el, i) => {
-      el.classList.remove("reveal", "in"); el.style.transitionDelay = ""; el.dataset.shown = "1";
       el.style.setProperty("--k", Math.min(i, 12));
     });
     panel.classList.remove("popping"); void panel.offsetWidth; panel.classList.add("popping");
-    clearTimeout(panel._pop); panel._pop = setTimeout(() => panel.classList.remove("popping"), 1600);
+    clearTimeout(panel._pop); panel._pop = setTimeout(() => panel.classList.remove("popping"), 900);
   };
   const selectTab = (name, focus) => {
     if (!TABS.includes(name) || name === currentTab) return;
@@ -225,8 +262,6 @@
       if (on) popPanel(panel);
     });
     if (focus) $("tab-" + name).focus();
-    replay($("tab-" + name), "pop");
-    replay(pill, "shine");
     movePill();
   };
   // If the address already names a tab (…/#instagram), keep it in step with the tab you're on.
@@ -350,7 +385,6 @@
       const from = logShown;
       logShown += LOG_PAGE;
       $("gh-log").insertAdjacentHTML("beforeend", log.slice(from, logShown).map(entryHTML).join(""));
-      if (typeof reveal === "function") reveal($("gh-log"));
       paintLog();
     });
   }
@@ -439,38 +473,9 @@
     }, true);
   }
 
-  // ---- scroll-in reveal ----
-  const root0 = document.documentElement;
-  const io = "IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches
-    ? new IntersectionObserver((entries) => entries.forEach((en) => {
-        if (!en.isIntersecting) return;
-        const el = en.target;
-        el.classList.add("in"); io.unobserve(el);
-        // once it has arrived, hand control back to the normal hover effects
-        setTimeout(() => { el.classList.remove("reveal", "in"); el.style.transitionDelay = ""; el.dataset.shown = "1"; }, 900);
-      }), { rootMargin: "0px 0px -40px 0px" })
-    : null;
-  const reveal = (scope, skipVisible) => {
-    if (!io) return;
-    scope.querySelectorAll(".card, .ig-tile, .link-item, .featured, .setup-card, .gh-project, .gh-entry").forEach((el, i) => {
-      if (el.classList.contains("reveal") || el.dataset.shown) return;
-      // Without the opening animation, whatever is already on screen just stays there.
-      if (skipVisible && el.offsetParent && el.getBoundingClientRect().top < innerHeight) { el.dataset.shown = "1"; return; }
-      el.classList.add("reveal");
-      el.style.transitionDelay = (i % 4) * 60 + "ms";
-      io.observe(el);
-    });
-  };
-  // Wait for the page intro to finish before cards start revealing on scroll.
-  const hasIntro = root0.classList.contains("intro");
-  setTimeout(() => reveal(document, !hasIntro), hasIntro ? 1500 : 0);
-  if (hasIntro) setTimeout(() => root0.classList.remove("intro"), 2600);
-  filters.addEventListener("click", () => reveal($("video-grid")));
-
-  // The speed lines turn forever; stop them while they're scrolled out of view to save battery.
-  if ("IntersectionObserver" in window) {
-    const hero = document.querySelector(".hero");
-    new IntersectionObserver(([en]) => hero.classList.toggle("away", !en.isIntersecting)).observe(hero);
+  // The opening is the page's one big moment. Take its class off once it has played.
+  if (document.documentElement.classList.contains("intro")) {
+    setTimeout(() => document.documentElement.classList.remove("intro"), 2600);
   }
 
   // ---- back to top (appears once you've scrolled past the top part) ----
@@ -499,11 +504,11 @@
     root.dataset.theme = next;
     try { localStorage.setItem("theme", next); } catch (e) {}
     paintToggle();
-    replay(toggle, "spin"); replay(toggle, "pop");
+    replay(toggle, "spin");
   };
   toggle.addEventListener("click", () => {
     const next = current() === "light" ? "dark" : "light";
-    toggle.classList.remove("spin", "pop");
+    toggle.classList.remove("spin");
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!document.startViewTransition || calm) {
       // Older browsers: colors fade smoothly via CSS instead.
@@ -547,9 +552,57 @@
     $("player-frame").innerHTML = `<iframe src="${igUrl(p)}embed/" title="Instagram post" allowfullscreen scrolling="no"></iframe>`;
     dlg.showModal();
   };
-  const close = () => { dlg.close(); };
-  dlg.addEventListener("close", () => { $("player-frame").innerHTML = ""; });
-  dlg.addEventListener("click", (e) => { if (e.target === dlg) close(); });
+  const phone = matchMedia("(max-width: 760px)"), calmPlayer = matchMedia("(prefers-reduced-motion: reduce)");
+  // Closes with a short animation: slides down on phones, fades elsewhere.
+  let closing = 0;
+  const close = () => {
+    if (!dlg.open || closing) return;
+    if (calmPlayer.matches) { dlg.close(); return; }
+    dlg.classList.add("closing");
+    if (phone.matches) dlg.style.transform = "translateY(100%)";
+    closing = setTimeout(() => dlg.close(), phone.matches ? 260 : 140);
+  };
+  dlg.addEventListener("cancel", (e) => { e.preventDefault(); close(); }); // Esc, or Back on Android
+
+  // Phones: hold the panel by its top or bottom edge and flick it down to close.
+  let drag = null;
+  dlg.addEventListener("pointerdown", (e) => {
+    if (!phone.matches || closing || !e.isPrimary || e.target === dlg && e.clientY < dlg.getBoundingClientRect().top) return;
+    if (e.target.closest("button, a, iframe")) return;
+    drag = { y: e.clientY, dy: 0, h: dlg.offsetHeight, lastY: e.clientY, lastT: e.timeStamp, v: 0 };
+    dlg.setPointerCapture(e.pointerId);
+    dlg.classList.add("dragging");
+  });
+  dlg.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    const dt = e.timeStamp - drag.lastT;
+    if (dt > 0) drag.v = (e.clientY - drag.lastY) / dt; // pixels per millisecond
+    drag.lastY = e.clientY; drag.lastT = e.timeStamp;
+    drag.dy = e.clientY - drag.y;
+    // Follows the finger down; pulling up only gives a little.
+    dlg.style.transform = `translateY(${drag.dy > 0 ? drag.dy : -Math.sqrt(-drag.dy)}px)`;
+  });
+  const endDrag = (e) => {
+    if (!drag) return;
+    const d = drag; drag = null;
+    dlg.classList.remove("dragging");
+    const flick = d.v > .4 && d.dy > 10 && e.timeStamp - d.lastT < 80;
+    if (e.type === "pointerup" && (flick || d.dy > d.h * .3)) close();
+    else dlg.style.transform = ""; // springs back
+  };
+  dlg.addEventListener("pointerup", endDrag);
+  dlg.addEventListener("pointercancel", endDrag);
+  dlg.addEventListener("close", () => {
+    clearTimeout(closing); closing = 0; drag = null;
+    dlg.classList.remove("closing", "dragging"); dlg.style.transform = "";
+    $("player-frame").innerHTML = "";
+  });
+  // A tap on the dark area closes it; the panel's own edge doesn't.
+  dlg.addEventListener("click", (e) => {
+    if (e.target !== dlg) return;
+    const r = dlg.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) close();
+  });
   $("player-close").addEventListener("click", close);
 
   document.addEventListener("click", (e) => {
